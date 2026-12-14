@@ -36,8 +36,11 @@ def sh(cmd: str) -> None:
 
 def weights_dir(path: str) -> str:
     p = Path(path)
-    if p.is_dir():
-        return str(p)
+    if p.is_dir():   # e.g. a Kaggle dataset folder; the adapter may sit a level or two deeper
+        cfg = next(p.rglob("adapter_config.json"), None)
+        if cfg is None:
+            sys.exit(f"No adapter_config.json anywhere under {p}")
+        return str(cfg.parent)
     out = WORK / "adaption_weights"
     if not (out / "adapter_config.json").is_file() and not any(out.rglob("adapter_config.json")):
         out.mkdir(parents=True, exist_ok=True)
