@@ -162,7 +162,8 @@ class GateResult:
 
     @property
     def precomputed_readers(self) -> list[str]:
-        return [k for k, r in self.readers.items() if not k.startswith("_") and r.get("source") == "precomputed"]
+        return [k for k, r in self.readers.items() if not k.startswith("_") and r.get("source") == "precomputed"
+                and r.get("status") == "ok"]
 
     def line(self, line_index: int) -> LineCheck:
         return next(l for l in self.lines if l.line_index == line_index)
