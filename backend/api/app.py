@@ -132,6 +132,26 @@ def _replay(n: str):
     return gate, {"mode": "replay", "transcript": transcript.to_dict()}, (image if image.is_file() else None)
 
 
+_ping_cache: dict[str, tuple[float, bool]] = {}
+
+
+def _model_reachable(base: str) -> bool:
+    """Is the live Adaption server answering? Cached for 30 s so the badge never hammers it."""
+    import time
+    import urllib.error
+    import urllib.request
+    hit = _ping_cache.get(base)
+    if hit and time.time() - hit[0] < 30:
+        return hit[1]
+    try:
+        with urllib.request.urlopen(base.rstrip("/") + "/health", timeout=5) as r:  # noqa: S310
+            ok = r.status == 200
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError):
+        ok = False
+    _ping_cache[base] = (time.time(), ok)
+    return ok
+
+
 def create_app() -> Flask:
     app = Flask(__name__)
     app.config["MAX_CONTENT_LENGTH"] = MAX_UPLOAD
@@ -257,7 +277,9 @@ def create_app() -> Flask:
     # Protected by ADAPTION_API_KEY, the same shared password the backend sends to the model server.
     @app.get("/api/adaption")
     def adaption_status():
-        return {"live_configured": bool(os.getenv("ADAPTION_API_BASE") and os.getenv("ADAPTION_API_KEY"))}
+        base = os.getenv("ADAPTION_API_BASE")
+        configured = bool(base and os.getenv("ADAPTION_API_KEY"))
+        return {"live_configured": configured, "reachable": configured and _model_reachable(base)}
 
     @app.post("/api/adaption")
     def adaption_register():

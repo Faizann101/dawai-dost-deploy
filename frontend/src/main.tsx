@@ -92,6 +92,19 @@ function App() {
     } catch {}
   }, [review?.review_id])
 
+  // Is the live Adaption model (Kaggle GPU) answering? Checked every minute for the badge.
+  const [adaptionLive, setAdaptionLive] = useState<boolean | null>(null)
+  useEffect(() => {
+    let on = true
+    const check = () => api.adaption().then(r => on && setAdaptionLive(r.reachable)).catch(() => on && setAdaptionLive(null))
+    check()
+    const t = setInterval(check, 60000)
+    return () => {
+      on = false
+      clearInterval(t)
+    }
+  }, [])
+
   // Live prescription: open items and approval come from the backend's review.
   setLiveOpen(review ? openCount(review) : null)
   const unresolved = review ? openCount(review) : countUnresolved(resolved)
@@ -220,6 +233,14 @@ function App() {
             <strong>{prefs.name}</strong>
             <span>{prefs.pharmacy}</span>
             <span>{review ? 'Live prescription' : 'Sample prescription (no upload yet)'}</span>
+            <span
+              title={adaptionLive ? 'The fine-tuned Adaption model is running on a GPU and reads every prescription live.'
+                : 'The Adaption GPU is off. Gemini and the rules parser still read everything; sample prescriptions use saved Adaption answers.'}
+              style={{ display: 'inline-flex', alignItems: 'center', gap: 6, marginTop: 4 }}
+            >
+              <span aria-hidden="true" style={{ width: 8, height: 8, borderRadius: '50%', background: adaptionLive ? '#70D2BE' : '#FF967B' }} />
+              {adaptionLive === null ? 'Adaption: checking…' : adaptionLive ? 'Adaption model: live' : 'Adaption model: offline'}
+            </span>
             <Link className="side-landing-link" to="/">
               ← Landing page
             </Link>

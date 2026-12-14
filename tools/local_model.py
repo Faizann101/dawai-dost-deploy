@@ -215,6 +215,14 @@ def serve(args):
             self.end_headers()
             self.wfile.write(out)
 
+        def do_GET(self):   # health check for the website's live/offline badge (no model call, no secrets)
+            out = b'{"ok": true}'
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Content-Length", str(len(out)))
+            self.end_headers()
+            self.wfile.write(out)
+
         def log_message(self, fmt, *a):
             print("request:", fmt % a, flush=True)
 

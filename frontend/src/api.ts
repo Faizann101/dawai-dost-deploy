@@ -128,6 +128,7 @@ export const api = {
     if (!r.ok) throw new Error('Could not load the sample prescription')
     return r.blob()
   },
+  adaption: () => call<{ live_configured: boolean; reachable: boolean }>('/api/adaption'),
   get: (id: string) => call<ReviewState>(`/api/prescriptions/${id}`),
   imageUrl: (id: string) => `${API_BASE}/api/prescriptions/${id}/image`,
   decide: (id: string, line_index: number, field: FieldId, choice: { value?: unknown; use_reader?: string; note?: string }) =>
