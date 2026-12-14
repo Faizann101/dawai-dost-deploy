@@ -1,0 +1,443 @@
+{
+  "$defs": {
+    "BoundingBox": {
+      "additionalProperties": false,
+      "description": "Gemini-native format, 0-1000 normalised to image size.",
+      "properties": {
+        "ymin": {
+          "maximum": 1000,
+          "minimum": 0,
+          "title": "Ymin",
+          "type": "integer"
+        },
+        "xmin": {
+          "maximum": 1000,
+          "minimum": 0,
+          "title": "Xmin",
+          "type": "integer"
+        },
+        "ymax": {
+          "maximum": 1000,
+          "minimum": 0,
+          "title": "Ymax",
+          "type": "integer"
+        },
+        "xmax": {
+          "maximum": 1000,
+          "minimum": 0,
+          "title": "Xmax",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ymin",
+        "xmin",
+        "ymax",
+        "xmax"
+      ],
+      "title": "BoundingBox",
+      "type": "object"
+    },
+    "Dosage": {
+      "additionalProperties": false,
+      "properties": {
+        "morning": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Morning"
+        },
+        "afternoon": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Afternoon"
+        },
+        "evening": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Evening"
+        },
+        "night": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Night"
+        }
+      },
+      "required": [
+        "morning",
+        "afternoon",
+        "evening",
+        "night"
+      ],
+      "title": "Dosage",
+      "type": "object"
+    },
+    "DoseUnit": {
+      "enum": [
+        "tablet",
+        "capsule",
+        "ml",
+        "drops",
+        "puff",
+        "application",
+        "unit"
+      ],
+      "title": "DoseUnit",
+      "type": "string"
+    },
+    "Evidence": {
+      "additionalProperties": false,
+      "description": "All keys must be present. Non-Gemini readers set every value to null.",
+      "properties": {
+        "medicine_name": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/BoundingBox"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "dosage": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/BoundingBox"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "food_relation": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/BoundingBox"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "duration_days": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/BoundingBox"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "as_needed": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/BoundingBox"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "medicine_name",
+        "dosage",
+        "food_relation",
+        "duration_days",
+        "as_needed"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "FlaggedField": {
+      "enum": [
+        "medicine_name",
+        "form",
+        "dosage",
+        "dose_unit",
+        "food_relation",
+        "duration_days",
+        "as_needed",
+        "max_per_day"
+      ],
+      "title": "FlaggedField",
+      "type": "string"
+    },
+    "FoodRelation": {
+      "enum": [
+        "before_food",
+        "after_food",
+        "with_food",
+        "any"
+      ],
+      "title": "FoodRelation",
+      "type": "string"
+    },
+    "Form": {
+      "enum": [
+        "tablet",
+        "capsule",
+        "syrup",
+        "drops",
+        "ointment",
+        "injection",
+        "inhaler",
+        "other"
+      ],
+      "title": "Form",
+      "type": "string"
+    },
+    "Medicine": {
+      "additionalProperties": false,
+      "properties": {
+        "line_index": {
+          "description": "1-based order on the prescription; used to align readers",
+          "minimum": 1,
+          "title": "Line Index",
+          "type": "integer"
+        },
+        "medicine_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Medicine Name"
+        },
+        "form": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Form"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_line": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Input text for the line. Informational, not compared.",
+          "title": "Source Line"
+        },
+        "dosage": {
+          "$ref": "#/$defs/Dosage"
+        },
+        "dose_unit": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/DoseUnit"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "food_relation": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FoodRelation"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "duration_days": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Duration Days"
+        },
+        "as_needed": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "As Needed"
+        },
+        "max_per_day": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Max Per Day"
+        },
+        "needs_pharmacist": {
+          "title": "Needs Pharmacist",
+          "type": "boolean"
+        },
+        "reason_codes": {
+          "items": {
+            "$ref": "#/$defs/ReasonCode"
+          },
+          "title": "Reason Codes",
+          "type": "array"
+        },
+        "reason_text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reason Text"
+        },
+        "flagged_fields": {
+          "items": {
+            "$ref": "#/$defs/FlaggedField"
+          },
+          "title": "Flagged Fields",
+          "type": "array"
+        },
+        "evidence": {
+          "$ref": "#/$defs/Evidence"
+        }
+      },
+      "required": [
+        "line_index",
+        "medicine_name",
+        "form",
+        "source_line",
+        "dosage",
+        "dose_unit",
+        "food_relation",
+        "duration_days",
+        "as_needed",
+        "max_per_day",
+        "needs_pharmacist",
+        "reason_codes",
+        "reason_text",
+        "flagged_fields",
+        "evidence"
+      ],
+      "title": "Medicine",
+      "type": "object"
+    },
+    "Reader": {
+      "enum": [
+        "gemini",
+        "adaption",
+        "rules_parser"
+      ],
+      "title": "Reader",
+      "type": "string"
+    },
+    "ReasonCode": {
+      "enum": [
+        "ambiguous_dose",
+        "illegible_name",
+        "illegible_dose",
+        "ambiguous_food_relation",
+        "ambiguous_duration",
+        "unrecognized_shorthand",
+        "unclear_form",
+        "conflicting_instructions",
+        "low_confidence",
+        "other"
+      ],
+      "title": "ReasonCode",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "prescription_id": {
+      "title": "Prescription Id",
+      "type": "string"
+    },
+    "reader": {
+      "$ref": "#/$defs/Reader"
+    },
+    "run_index": {
+      "anyOf": [
+        {
+          "maximum": 3,
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Gemini runs 1..3. null for other readers.",
+      "title": "Run Index"
+    },
+    "medicines": {
+      "items": {
+        "$ref": "#/$defs/Medicine"
+      },
+      "minItems": 1,
+      "title": "Medicines",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "prescription_id",
+    "reader",
+    "run_index",
+    "medicines"
+  ],
+  "title": "ReaderOutput",
+  "type": "object"
+}

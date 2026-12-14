@@ -1,0 +1,102 @@
+html { scroll-behavior: smooth; }
+.dd { --ink: #0e1f24; --sand: #e9e1d6; --teal: #6fd3c1; --coral: #ff8a66; background: var(--ink); color: #f4efe8; font: 17px/1.6 system-ui, sans-serif; overflow-x: hidden; min-height: 100vh; }
+.dd * { box-sizing: border-box; }
+.dd h1, .dd h2 { font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif; font-weight: 600; line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 24px; text-wrap: balance; color: inherit; }
+.dd h1 { font-size: clamp(2.6rem, 6vw, 5.4rem); }
+.dd h2 { font-size: clamp(2rem, 4.2vw, 3.6rem); }
+.dd h3 { color: inherit; font-family: inherit; }
+.dd section { padding: clamp(72px, 10vw, 140px) 8vw; }
+.dd .sand { background: var(--sand); color: var(--ink); }
+.dd a { color: inherit; }
+.dd button { font: inherit; cursor: pointer; border: 1px solid #8886; border-radius: 99px; background: transparent; color: inherit; padding: 8px 14px; transition: transform .16s ease-out; display: inline-block; }
+.dd button:active, .dd .dd-btn:active { transform: scale(.97); }
+.dd button[aria-pressed="true"] { background: var(--teal); color: var(--ink); }
+.dd :focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+
+.dd-hero { min-height: 100svh; display: grid; grid-template-columns: 62fr 38fr; align-items: center; gap: 32px; padding: 48px 8vw; background: radial-gradient(circle at 80% 40%, #1f5a5c, transparent 55%); }
+.dd-logo { font-weight: 700; color: var(--teal); }
+.dd-lead { max-width: 52ch; }
+.dd-hero ul { display: flex; flex-wrap: wrap; gap: 8px 28px; padding: 0; margin-top: 40px; font-size: .9rem; opacity: .8; }
+.dd .dd-btn { display: inline-block; padding: 14px 26px; margin: 8px 12px 0 0; border-radius: 99px; background: var(--teal); color: var(--ink); font-weight: 700; text-decoration: none; transition: transform .16s ease-out; }
+.dd .dd-btn.ghost { background: transparent; color: inherit; border: 1px solid #fff5; }
+.dd-jar { width: 100%; height: min(68vh, 560px); }
+.dd-loading { border-radius: 40px; background: #ffffff0a; }
+
+.dd-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px; margin: 48px 0 0; }
+.dd-scrawl { font: italic 1.5rem "Segoe Print", "Bradley Hand", cursive; min-height: 80px; border-bottom: 1px solid #0e1f2440; }
+.dd-steps { list-style: none; padding: 0; max-width: 720px; }
+.dd-steps li { display: grid; grid-template-columns: 56px 1fr; column-gap: 24px; position: relative; padding-bottom: 36px; }
+.dd-steps li:not(:last-child)::before { content: ""; position: absolute; left: 27px; top: 56px; bottom: 0; width: 2px; background: #6fd3c155; }
+.dd-steps span { grid-row: span 2; width: 56px; height: 56px; border-radius: 50%; border: 1px solid var(--teal); display: grid; place-items: center; }
+.dd-steps h3, .dd-steps p { margin: 0; }
+#verify article { background: #fff; padding: 28px; border-radius: 20px; }
+#verify article.flag { background: #ffe0d4; outline: 2px solid var(--coral); }
+.dd-verdict { margin-top: 32px; font-size: 1.2rem; max-width: 60ch; }
+
+.dd-split { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.dd-langs { display: flex; gap: 8px; margin-bottom: 16px; }
+.dd-phone { background: #fffaf3; color: var(--ink); padding: 20px; border-radius: 40px; border: 8px solid #263b41; display: grid; gap: 12px; max-width: 460px; }
+.dd-med { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; padding: 18px; border-radius: 22px; background: color-mix(in srgb, var(--c) 22%, white); font-size: 1.4rem; }
+.dd-med i { width: 40px; height: 40px; background: var(--c); }
+.dd-dots { color: var(--c); letter-spacing: 4px; }
+
+.dd-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; padding: 32px; position: relative; border-radius: 24px; background: linear-gradient(120deg, #aab4b8, #eef2f3 45%, #9ea9ad); transform: rotate(-4deg); }
+.dd-strip i { aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff, #ff8a66 70%); box-shadow: 0 4px 8px #0004; }
+.dd-qr { position: absolute; right: -12px; bottom: -36px; width: 120px; height: 120px; border: 10px solid #fff; border-radius: 12px; background: conic-gradient(#0e1f24 25%, #fff 0 50%, #0e1f24 0 75%, #fff 0) 0 0 / 25px 25px; box-shadow: 0 12px 30px #0005; }
+
+.dd-y2k { text-align: center; padding: 32px; border-radius: 16px; border: 4px ridge #d9d4ff; background: linear-gradient(160deg, #3b1d8f, #d9469e); font-family: "Trebuchet MS", sans-serif; }
+.dd-y2k b { font-size: 1.8rem; text-shadow: 3px 3px #00e5ff; }
+.dd-y2k div { display: flex; justify-content: center; gap: 12px; }
+.dd-y2k button { font-size: 2rem; background: #fff3; }
+
+.dd-users { display: grid; grid-template-columns: 1.3fr 1fr; gap: 20px; }
+.dd-users article { padding: 40px; border-radius: 28px; }
+.dd-users .pharm { grid-row: span 2; background: var(--ink); color: #fff; min-height: 380px; display: flex; flex-direction: column; justify-content: end; }
+.dd-users .pat { background: var(--coral); }
+.dd-users .care { background: #fff; }
+#safety dt { font-weight: 700; color: var(--teal); }
+#safety dd { margin: 4px 0 0; }
+
+.dd .dd-final { text-align: center; padding-bottom: 32px; background: radial-gradient(ellipse at 50% 30%, #1f5a5c, transparent 65%); }
+.dd .dd-btn.big { font-size: clamp(.95rem, 2vw, 1.3rem); padding: 22px 40px; margin: 24px 0 0; }
+.dd footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; border-top: 1px solid #fff3; margin-top: 96px; padding-top: 24px; }
+.dd nav { display: flex; gap: 24px; }
+
+.dd .rv { opacity: 0; translate: 0 20px; transition: opacity .6s cubic-bezier(.23,1,.32,1), translate .6s cubic-bezier(.23,1,.32,1); }
+.dd .rv.in { opacity: 1; translate: 0 0; }
+
+@media (max-width: 800px) {
+  .dd-hero, .dd-split, .dd-users { grid-template-columns: 1fr; }
+  .dd-jar { height: 360px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .dd .rv { opacity: 1; translate: none; transition: none; }
+}
+
+/* Section transitions: each section slides over the last like a sheet, content arrives in sequence. */
+.dd section { position: relative; margin-top: -40px; border-radius: 40px 40px 0 0; background-color: var(--ink); }
+.dd section.sand { background-color: var(--sand); }
+.dd .dd-grid > .rv:nth-child(3n+2), .dd .dd-users > .rv:nth-child(2) { transition-delay: 80ms; }
+.dd .dd-grid > .rv:nth-child(3n), .dd .dd-users > .rv:nth-child(3) { transition-delay: 160ms; }
+.dd h2.rv { translate: 0 44px; }
+.dd h2.rv.in { translate: 0 0; }
+@media (prefers-reduced-motion: reduce) { .dd h2.rv { translate: none; } }
+
+/* Floating navigation */
+.dd-top { position: fixed; z-index: 10; top: 16px; left: 50%; translate: -50% 0; width: min(1120px, 92vw); display: flex; align-items: center; gap: 24px; padding: 10px 12px 10px 24px; border-radius: 18px; background: #0e1f24cc; backdrop-filter: blur(16px); border: 1px solid #fff2; font-size: .92rem; }
+.dd-top b { margin-right: auto; color: var(--teal); }
+.dd-top a { text-decoration: none; }
+.dd .dd-top .dd-go { padding: 8px 16px; border-radius: 12px; background: #f4efe8; color: var(--ink); font-weight: 700; }
+.dd [id] { scroll-margin-top: 88px; }
+/* Hero light: soft diagonal beams behind the content */
+.dd-hero { position: relative; isolation: isolate; padding-top: 112px; }
+.dd-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: repeating-linear-gradient(48deg, transparent 0 90px, #6fd3c11f 150px, #ff8a6617 190px, transparent 250px 340px); mask-image: radial-gradient(ellipse at 75% 45%, #000, transparent 68%); }
+/* Scan beam ties the strip's sticker to the plan */
+.dd-beam { position: absolute; right: -20px; bottom: -36px; width: 136px; height: 3px; background: var(--teal); box-shadow: 0 0 16px 4px #6fd3c1aa; pointer-events: none; z-index: 1; animation: dd-scan 2.4s ease-in-out infinite alternate; }
+@keyframes dd-scan { to { translate: 0 -118px; } }
+.dd-timer { display: block; height: 8px; margin: 12px auto; max-width: 260px; background: #00e5ff; transform-origin: left; animation: dd-drain 20s linear forwards; animation-play-state: paused; }
+.dd-y2k:hover .dd-timer, .dd-y2k:focus-within .dd-timer { animation-play-state: running; }
+@keyframes dd-drain { to { transform: scaleX(0); } }
+@media (max-width: 800px) { .dd-top a:not(.dd-go) { display: none; } }
+@media (prefers-reduced-motion: reduce) { .dd-beam, .dd-timer { animation: none; } }

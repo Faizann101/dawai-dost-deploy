@@ -1,0 +1,1 @@
+{"compilerOptions":{"jsx":"react-jsx","strict":true,"allowJs":true,"module":"ESNext","moduleResolution":"bundler","target":"ES2020","noEmit":true},"include":["src"]}

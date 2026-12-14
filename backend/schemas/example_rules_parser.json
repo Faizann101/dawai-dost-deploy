@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "prescription_id": "rx_0001",
+  "reader": "rules_parser",
+  "run_index": null,
+  "medicines": [
+    {
+      "line_index": 1,
+      "medicine_name": "Medicine A",
+      "form": "tablet",
+      "source_line": "Medicine A 1-0-1 PC x 5 days",
+      "dosage": { "morning": 1, "afternoon": 0, "evening": 0, "night": 1 },
+      "dose_unit": "tablet",
+      "food_relation": "after_food",
+      "duration_days": 5,
+      "as_needed": false,
+      "max_per_day": null,
+      "needs_pharmacist": false,
+      "reason_codes": [],
+      "reason_text": null,
+      "flagged_fields": [],
+      "evidence": {
+        "medicine_name": null, "dosage": null, "food_relation": null,
+        "duration_days": null, "as_needed": null
+      }
+    }
+  ]
+}
