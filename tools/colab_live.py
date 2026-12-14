@@ -107,7 +107,7 @@ def main() -> None:
     print(f"\nLIVE: Adaption is connected to {a.space}\nKeep this cell running. Stop it to switch Adaption off.\n", flush=True)
     try:
         while True:
-            time.sleep(300)
+            time.sleep(60)   # re-register every minute: a Render restart forgets the address
             if model.poll() is not None or tunnel.poll() is not None:
                 sys.exit("the model or the tunnel stopped; run the cell again")
             register(a.space, a.key, base)   # re-register in case the Space restarted
