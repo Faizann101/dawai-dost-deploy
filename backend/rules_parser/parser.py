@@ -258,14 +258,33 @@ def _empty_line(line_index: int) -> dict:
     }
 
 
+# US/Latin frequency shorthand -> the Indian forms the contract defines. Exact synonyms only:
+# QID / q6h-style schedules have no 4-slot mapping in the contract and stay flagged.
+_US_FREQ = [
+    (re.compile(r"(?<!\w)b\.?i\.?d\.?(?!\w)", re.I), "BD"),
+    (re.compile(r"(?<!\w)t\.?i\.?d\.?(?!\w)", re.I), "TDS"),
+    (re.compile(r"(?<!\w)q\.?h\.?s\.?(?!\w)", re.I), "HS"),
+    (re.compile(r"(?<!\w)q\.?d\.?(?!\w)", re.I), "OD"),
+]
+# "1 tab", "2 tabs", "1 cap" in the directions name the form as plainly as a "Tab" prefix does.
+_COUNT_FORM = re.compile(r"(?<![\w./])(?:\d+(?:\.\d+)?|½|¼|1/2|1/4)\s*(?P<f>tabs?|tablets?|caps?|capsules?)\b", re.I)
+
+
 def parse_line(line_index: int, text: Optional[str]) -> dict:
     """One transcript line -> one schema v1.0 Medicine dict."""
     if not text or not text.strip():
         return _empty_line(line_index)
-    text = " ".join(text.split())
+    original = " ".join(text.split())
+    text = original
+    for rx, indian in _US_FREQ:
+        text = rx.sub(indian, text)
     flags: list[tuple[str, str]] = []
 
     prefix_form, name, directions = _split(text)
+    if prefix_form is None and name:
+        cf = _COUNT_FORM.search(directions)
+        if cf:
+            prefix_form = _PREFIX_FORM.get(cf["f"].lower())
     if name is None or "?" in name:
         flags.append(("medicine_name", "illegible_name"))
     elif re.search(r"[^\x00-\x7F]", name) or len(name.split()) > 4 or re.search(r"\d\s*(?:ml|tabs?)\b", name, re.I):
@@ -347,7 +366,7 @@ def parse_line(line_index: int, text: Optional[str]) -> dict:
         "line_index": line_index,
         "medicine_name": name,
         "form": form,
-        "source_line": text,
+        "source_line": original,
         "dosage": {"morning": m, "afternoon": a, "evening": e, "night": n},
         "dose_unit": dose_unit,
         "food_relation": food,
