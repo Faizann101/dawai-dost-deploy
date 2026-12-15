@@ -1,0 +1,262 @@
+{
+  "image": "test_images\\1.png",
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "run_index": 2,
+  "failure_kind": null,
+  "failure_detail": null,
+  "attempts": [
+    "ok"
+  ],
+  "output": {
+    "schema_version": "1.0",
+    "prescription_id": "rx_image_1",
+    "reader": "gemini",
+    "run_index": 2,
+    "medicines": [
+      {
+        "line_index": 1,
+        "medicine_name": "flagyl 400",
+        "form": "tablet",
+        "source_line": "flagyl 400 1-0-1 BBF BD",
+        "dosage": {
+          "morning": 1.0,
+          "afternoon": 0.0,
+          "evening": 0.0,
+          "night": 1.0
+        },
+        "dose_unit": "tablet",
+        "food_relation": "before_food",
+        "duration_days": null,
+        "as_needed": false,
+        "max_per_day": null,
+        "needs_pharmacist": true,
+        "reason_codes": [
+          "ambiguous_duration",
+          "low_confidence"
+        ],
+        "reason_text": "Duration not stated and BD frequency requires verification.",
+        "flagged_fields": [
+          "duration_days",
+          "food_relation"
+        ],
+        "evidence": {
+          "medicine_name": {
+            "ymin": 491,
+            "xmin": 286,
+            "ymax": 535,
+            "xmax": 562
+          },
+          "dosage": {
+            "ymin": 526,
+            "xmin": 626,
+            "ymax": 560,
+            "xmax": 841
+          },
+          "food_relation": {
+            "ymin": 667,
+            "xmin": 578,
+            "ymax": 696,
+            "xmax": 639
+          },
+          "duration_days": null,
+          "as_needed": null
+        }
+      },
+      {
+        "line_index": 2,
+        "medicine_name": "Drotin M",
+        "form": "tablet",
+        "source_line": "Tab. Drotin M 1-1-1 BBF BD",
+        "dosage": {
+          "morning": 1.0,
+          "afternoon": 1.0,
+          "evening": 0.0,
+          "night": 1.0
+        },
+        "dose_unit": "tablet",
+        "food_relation": "before_food",
+        "duration_days": null,
+        "as_needed": false,
+        "max_per_day": null,
+        "needs_pharmacist": true,
+        "reason_codes": [
+          "ambiguous_duration",
+          "low_confidence"
+        ],
+        "reason_text": "Duration not stated and BD frequency requires verification.",
+        "flagged_fields": [
+          "duration_days",
+          "food_relation"
+        ],
+        "evidence": {
+          "medicine_name": {
+            "ymin": 597,
+            "xmin": 170,
+            "ymax": 631,
+            "xmax": 405
+          },
+          "dosage": {
+            "ymin": 579,
+            "xmin": 619,
+            "ymax": 619,
+            "xmax": 834
+          },
+          "food_relation": {
+            "ymin": 667,
+            "xmin": 578,
+            "ymax": 696,
+            "xmax": 639
+          },
+          "duration_days": null,
+          "as_needed": null
+        }
+      },
+      {
+        "line_index": 3,
+        "medicine_name": "Pan 40",
+        "form": "tablet",
+        "source_line": "Tab. Pan 40 1-0-1 BBF BD",
+        "dosage": {
+          "morning": 1.0,
+          "afternoon": 0.0,
+          "evening": 0.0,
+          "night": 1.0
+        },
+        "dose_unit": "tablet",
+        "food_relation": "before_food",
+        "duration_days": null,
+        "as_needed": false,
+        "max_per_day": null,
+        "needs_pharmacist": true,
+        "reason_codes": [
+          "ambiguous_duration",
+          "low_confidence"
+        ],
+        "reason_text": "Duration not stated and BD frequency requires verification.",
+        "flagged_fields": [
+          "duration_days",
+          "food_relation"
+        ],
+        "evidence": {
+          "medicine_name": {
+            "ymin": 651,
+            "xmin": 169,
+            "ymax": 687,
+            "xmax": 371
+          },
+          "dosage": {
+            "ymin": 630,
+            "xmin": 622,
+            "ymax": 665,
+            "xmax": 810
+          },
+          "food_relation": {
+            "ymin": 667,
+            "xmin": 578,
+            "ymax": 696,
+            "xmax": 639
+          },
+          "duration_days": null,
+          "as_needed": null
+        }
+      },
+      {
+        "line_index": 4,
+        "medicine_name": "Dyril 2mg",
+        "form": "tablet",
+        "source_line": "Tab Dyril 2mg 1-0-1 BBF BD",
+        "dosage": {
+          "morning": 1.0,
+          "afternoon": 0.0,
+          "evening": 0.0,
+          "night": 1.0
+        },
+        "dose_unit": "tablet",
+        "food_relation": "before_food",
+        "duration_days": null,
+        "as_needed": false,
+        "max_per_day": null,
+        "needs_pharmacist": true,
+        "reason_codes": [
+          "ambiguous_duration",
+          "low_confidence"
+        ],
+        "reason_text": "Duration not stated and BD frequency requires verification.",
+        "flagged_fields": [
+          "duration_days",
+          "food_relation"
+        ],
+        "evidence": {
+          "medicine_name": {
+            "ymin": 717,
+            "xmin": 174,
+            "ymax": 789,
+            "xmax": 573
+          },
+          "dosage": {
+            "ymin": 711,
+            "xmin": 626,
+            "ymax": 752,
+            "xmax": 841
+          },
+          "food_relation": {
+            "ymin": 667,
+            "xmin": 578,
+            "ymax": 696,
+            "xmax": 639
+          },
+          "duration_days": null,
+          "as_needed": null
+        }
+      },
+      {
+        "line_index": 5,
+        "medicine_name": "electral powder",
+        "form": "other",
+        "source_line": "electral powder SOS",
+        "dosage": {
+          "morning": null,
+          "afternoon": null,
+          "evening": null,
+          "night": null
+        },
+        "dose_unit": null,
+        "food_relation": null,
+        "duration_days": null,
+        "as_needed": true,
+        "max_per_day": null,
+        "needs_pharmacist": true,
+        "reason_codes": [
+          "unclear_form",
+          "ambiguous_duration",
+          "low_confidence"
+        ],
+        "reason_text": "Powder form cannot be directly mapped to standard units; duration not stated.",
+        "flagged_fields": [
+          "form",
+          "dose_unit",
+          "dosage",
+          "duration_days"
+        ],
+        "evidence": {
+          "medicine_name": {
+            "ymin": 794,
+            "xmin": 149,
+            "ymax": 847,
+            "xmax": 560
+          },
+          "dosage": null,
+          "food_relation": null,
+          "duration_days": null,
+          "as_needed": {
+            "ymin": 801,
+            "xmin": 673,
+            "ymax": 825,
+            "xmax": 774
+          }
+        }
+      }
+    ]
+  }
+}

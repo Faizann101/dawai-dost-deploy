@@ -1,0 +1,48 @@
+{
+ "train": {
+  "n": 1314,
+  "kind": {
+   "generated": 1200,
+   "ambiguous": 114
+  },
+  "lang": {
+   "ta": 304,
+   "hi": 369,
+   "en": 627,
+   "mixed": 14
+  },
+  "style": {
+   "pattern3": 273,
+   "abbrev": 275,
+   "words": 186,
+   "pattern4": 250,
+   "sentence": 99,
+   "ambiguous": 114,
+   "prn": 117
+  },
+  "needs_pharmacist": 769
+ },
+ "test": {
+  "n": 102,
+  "kind": {
+   "generated": 90,
+   "ambiguous": 12
+  },
+  "lang": {
+   "ta": 25,
+   "en": 52,
+   "hi": 24,
+   "mixed": 1
+  },
+  "style": {
+   "pattern4": 24,
+   "abbrev": 20,
+   "pattern3": 21,
+   "words": 13,
+   "plus": 6,
+   "prn": 6,
+   "ambiguous": 12
+  },
+  "needs_pharmacist": 58
+ }
+}

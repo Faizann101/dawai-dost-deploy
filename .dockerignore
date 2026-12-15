@@ -1,0 +1,13 @@
+**/node_modules
+**/dist
+**/__pycache__
+**/.pytest_cache
+**/.env
+**/.env.*
+!**/.env.example
+data/runtime
+live_outputs/*
+!live_outputs/all_6_images
+.git
+test_images/1.png
+test_images/6.png

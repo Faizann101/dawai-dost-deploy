@@ -1,0 +1,23 @@
+{
+  "prescription_id": "rx_demo_1",
+  "source": "manual",
+  "_note": "The exact lines printed on the synthetic demo image.",
+  "lines": [
+    {
+      "line_index": 1,
+      "text": "Tab Pan 40 1-0-1 AC x 5 days"
+    },
+    {
+      "line_index": 2,
+      "text": "Tab Dolo 650 1-0-1 PC x 3 days"
+    },
+    {
+      "line_index": 3,
+      "text": "Syp Ascoril LS 5 ml TDS PC x 5 days"
+    },
+    {
+      "line_index": 4,
+      "text": "Tab Cetzine 10mg 0-0-1 x 5 days"
+    }
+  ]
+}

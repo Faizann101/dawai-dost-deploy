@@ -1,0 +1,155 @@
+{
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "run_index": 3,
+  "failure_kind": null,
+  "failure_detail": null,
+  "attempts": [
+    "transient_api_error 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "contract_violation line 1 duration_days: no treatment duration in this medicine's directions. A days-supply, dispense or refill figure is not a duration: use null and flag it.; line 2 duration_days: no treatment duration in this medicine's directions. A days-supply, dispense or refill figure is not a duration: use null and flag it.; line 3 duration_days: no treatment duration in this medicine's directions. A days-supply, dispense or refill figure is not a duration: use null and flag it.",
+    "ok"
+  ],
+  "output": {
+    "schema_version": "1.0",
+    "prescription_id": "rx_manual_test",
+    "reader": "gemini",
+    "run_index": 3,
+    "medicines": [
+      {
+        "line_index": 1,
+        "medicine_name": "Metformin hydrochloride 500 mg tablet",
+        "form": "tablet",
+        "source_line": "Take 1 tablet (500 mg total) by mouth in the morning with breakfast and 1 tablet in the evening with dinner.",
+        "dosage": {
+          "morning": 1.0,
+          "afternoon": 0.0,
+          "evening": 1.0,
+          "night": 0.0
+        },
+        "dose_unit": "tablet",
+        "food_relation": "with_food",
+        "duration_days": null,
+        "as_needed": false,
+        "max_per_day": null,
+        "needs_pharmacist": true,
+        "reason_codes": [
+          "ambiguous_duration"
+        ],
+        "reason_text": "Duration not stated on prescription",
+        "flagged_fields": [
+          "duration_days"
+        ],
+        "evidence": {
+          "medicine_name": {
+            "ymin": 409,
+            "xmin": 108,
+            "ymax": 423,
+            "xmax": 407
+          },
+          "dosage": {
+            "ymin": 432,
+            "xmin": 194,
+            "ymax": 451,
+            "xmax": 894
+          },
+          "food_relation": {
+            "ymin": 433,
+            "xmin": 544,
+            "ymax": 448,
+            "xmax": 605
+          },
+          "duration_days": null,
+          "as_needed": null
+        }
+      },
+      {
+        "line_index": 2,
+        "medicine_name": "Lisinopril 10 mg tablet",
+        "form": "tablet",
+        "source_line": "Take 1 tablet (10 mg total) by mouth in the morning.",
+        "dosage": {
+          "morning": 1.0,
+          "afternoon": 0.0,
+          "evening": 0.0,
+          "night": 0.0
+        },
+        "dose_unit": "tablet",
+        "food_relation": null,
+        "duration_days": null,
+        "as_needed": false,
+        "max_per_day": null,
+        "needs_pharmacist": true,
+        "reason_codes": [
+          "ambiguous_food_relation",
+          "ambiguous_duration"
+        ],
+        "reason_text": "Food relation and duration not stated on prescription",
+        "flagged_fields": [
+          "food_relation",
+          "duration_days"
+        ],
+        "evidence": {
+          "medicine_name": {
+            "ymin": 541,
+            "xmin": 108,
+            "ymax": 556,
+            "xmax": 307
+          },
+          "dosage": {
+            "ymin": 564,
+            "xmin": 194,
+            "ymax": 576,
+            "xmax": 548
+          },
+          "food_relation": null,
+          "duration_days": null,
+          "as_needed": null
+        }
+      },
+      {
+        "line_index": 3,
+        "medicine_name": "Atorvastatin calcium 20 mg tablet",
+        "form": "tablet",
+        "source_line": "Take 1 tablet (20 mg total) by mouth in the evening.",
+        "dosage": {
+          "morning": 0.0,
+          "afternoon": 0.0,
+          "evening": 1.0,
+          "night": 0.0
+        },
+        "dose_unit": "tablet",
+        "food_relation": null,
+        "duration_days": null,
+        "as_needed": false,
+        "max_per_day": null,
+        "needs_pharmacist": true,
+        "reason_codes": [
+          "ambiguous_food_relation",
+          "ambiguous_duration"
+        ],
+        "reason_text": "Food relation and duration not stated on prescription",
+        "flagged_fields": [
+          "food_relation",
+          "duration_days"
+        ],
+        "evidence": {
+          "medicine_name": {
+            "ymin": 656,
+            "xmin": 108,
+            "ymax": 670,
+            "xmax": 408
+          },
+          "dosage": {
+            "ymin": 678,
+            "xmin": 194,
+            "ymax": 692,
+            "xmax": 559
+          },
+          "food_relation": null,
+          "duration_days": null,
+          "as_needed": null
+        }
+      }
+    ]
+  }
+}

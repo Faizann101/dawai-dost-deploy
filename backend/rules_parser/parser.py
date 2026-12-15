@@ -53,6 +53,7 @@ _NAME_END = re.compile(
         r"(?<![\w./])\d+(?:\.\d+)?\s*(?:ml|tabs?|tablets?|caps?|capsules?|drops|puffs?)\b",
         r"(?<![\w./])(?:½|¼|1/2|1/4)\s*(?:tabs?|tablets?)?",
         r"\[",
+        r"(?<!\w)sig\b\.?:?",   # "Sig:" (signa) starts the directions on printed prescriptions
         r"(?:\bx|×)\s*\d+\s*(?:days?|d|weeks?|wks?|months?|mths?)\b|(?:\bx|×)\s*\d+\s*/\s*(?:7|52|12)\b",
         r"\b(?:take|apply|instil|use|morning|afternoon|evening|night|bedtime)\b",
         r"\b(?:subah|dopahar|shaam|raat|kaalai|madhiyam|maalai|iravu)\b|सुबह|दोपहर|शाम|रात|காலை|மதியம்|மாலை|இரவு",

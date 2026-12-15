@@ -1,0 +1,14 @@
+{
+  "image": "test_images\\5.png",
+  "status": "manual_review",
+  "model": "gemini-3.5-flash-lite",
+  "run_index": 3,
+  "failure_kind": "correction_changed_clinical_values",
+  "failure_detail": "line 4 source_line: dose pattern rewritten during correction",
+  "attempts": [
+    "transient_api_error 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "contract_violation medicines.3: Value error, as_needed=true requires all dosage slots to be null",
+    "contract_violation correction altered clinical values: line 4 source_line: dose pattern rewritten during correction"
+  ],
+  "output": null
+}

@@ -1,0 +1,23 @@
+{
+  "prescription_id": "rx_demo_2",
+  "source": "manual",
+  "_note": "The exact lines printed on the synthetic demo image.",
+  "lines": [
+    {
+      "line_index": 1,
+      "text": "Tab Metfor 500 subah 1, raat 1 khane ke baad x 30 din"
+    },
+    {
+      "line_index": 2,
+      "text": "Cap Omez 20 1-0-0 khali pet x 14 days"
+    },
+    {
+      "line_index": 3,
+      "text": "Tab Amlong 5 1-0-0 sapadukku apram x 30 days"
+    },
+    {
+      "line_index": 4,
+      "text": "Tab Ondem 4 1 tab SOS max 3/day"
+    }
+  ]
+}

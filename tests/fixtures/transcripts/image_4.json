@@ -1,0 +1,23 @@
+{
+  "prescription_id": "rx_image_4",
+  "source": "manual",
+  "_note": "Typed by hand from test_images/4.png, medicine lines only. Test fixture, not model output.",
+  "lines": [
+    {
+      "line_index": 1,
+      "text": "T. Acyclovir 400 1-0-0-1 x 5 days"
+    },
+    {
+      "line_index": 2,
+      "text": "T. Zincovit 1-0-0-0 x 1 week"
+    },
+    {
+      "line_index": 3,
+      "text": "T. Limcee 500 1-0-0-1 x 1 week"
+    },
+    {
+      "line_index": 4,
+      "text": "Caladryl lotion 1/2"
+    }
+  ]
+}
