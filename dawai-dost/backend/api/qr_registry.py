@@ -94,6 +94,8 @@ def lan_ip() -> str:
 
 def patient_app_base() -> str:
     base = os.getenv("PATIENT_APP_URL", "").strip()
+    if not base and os.getenv("RENDER_EXTERNAL_URL"):          # deployed on Render: same site, /patient/
+        base = os.getenv("RENDER_EXTERNAL_URL").rstrip("/") + "/patient/"
     if not base:
         base = f"http://{lan_ip()}:{os.getenv('PATIENT_APP_PORT', '5174')}/"
     return base if base.endswith("/") else base + "/"
@@ -127,3 +129,28 @@ def lookup(runtime: Path, token: str) -> dict | None:
         con.row_factory = sqlite3.Row
         r = con.execute("SELECT * FROM qr_links WHERE token = ?", (token,)).fetchone()
     return dict(r) if r else None
+
+
+# ---- Approved plans in Supabase too, so QR stickers keep working after the server restarts or is
+# redeployed (free hosts wipe local files). Local JSON files stay the fast copy.
+def save_plan(plan_id: str, plan: dict, approved: dict) -> None:
+    if supabase_config():
+        _supabase("POST", "plans", {"plan_id": plan_id, "plan": plan, "approved": approved},
+                  prefer="resolution=merge-duplicates,return=minimal")
+
+
+def ensure_local(runtime: Path, plan_id: str) -> None:
+    """Bring a plan back from Supabase when this server has no local copy (after a restart)."""
+    if not supabase_config() or not TOKEN.match(plan_id or ""):
+        return
+    if (runtime / "plans" / f"{plan_id}.json").is_file() and (runtime / "approved" / f"{plan_id}.json").is_file():
+        return
+    try:
+        rows = _supabase("GET", f"plans?plan_id=eq.{urllib.parse.quote(plan_id)}&select=plan,approved")
+    except StoreError:
+        return                                   # callers answer 404/503 as before
+    if rows:
+        for folder, key in (("plans", "plan"), ("approved", "approved")):
+            path = runtime / folder / f"{plan_id}.json"
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps(rows[0][key], ensure_ascii=False, indent=2), encoding="utf-8")

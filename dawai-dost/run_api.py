@@ -42,6 +42,7 @@ print(f"  voice: {'stub tone' if cfg['stub'] else 'ElevenLabs key set' if cfg['l
       f", model {cfg['model']}, voices {cfg['voices']}")
 from backend.api import qr_registry  # noqa: E402
 print(f"  QR ids stored in: {'Supabase ' + qr_registry.supabase_config()[0] if qr_registry.supabase_config() else 'SQLite data/runtime/dawai.db (no SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY in .env)'}")
-print(f"  QR codes open: {qr_registry.patient_app_base()}?plan=<id>   (phone and laptop on the same Wi-Fi;"
-      f" start the patient app with: cd dawai-patient; npm run dev)")
+deployed = os.getenv("PATIENT_APP_URL") or os.getenv("RENDER_EXTERNAL_URL")
+print(f"  QR codes open: {qr_registry.patient_app_base()}?plan=<id>" + ("" if deployed else
+      "   (phone and laptop on the same Wi-Fi; start the patient app with: cd dawai-patient; npm run dev)"))
 create_app().run(host=host, port=port, debug=False, threaded=True)

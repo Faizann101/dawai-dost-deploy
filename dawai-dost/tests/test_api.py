@@ -92,7 +92,8 @@ def test_bad_inputs(client):
 
 
 def test_image_is_served_for_crops(client):
-    rid = client.post("/api/prescriptions?replay=6&without_adaption=1").get_json()["review_id"]
+    # Image 4: photos 1 and 6 show real patients and are not shipped (replay 6 runs without its photo).
+    rid = client.post("/api/prescriptions?replay=4&without_adaption=1").get_json()["review_id"]
     r = client.get(f"/api/prescriptions/{rid}/image")
     assert r.status_code == 200 and r.data[:4] == b"\x89PNG"
 

@@ -29,7 +29,7 @@ import tempfile
 from pathlib import Path
 from threading import Lock
 
-from flask import Flask, abort, jsonify, request, send_file
+from flask import Flask, abort, jsonify, redirect, request, send_file
 
 from backend.gate.agreement import READERS, run_gate
 from backend.gate.review import ReviewError, ReviewSession
@@ -300,6 +300,10 @@ def create_app() -> Flask:
         approved["qr_url"] = link["url"]
         _save(RUNTIME / "approved" / f"{approved['plan_id']}.json", approved)       # pharmacist record (has names)
         _save(RUNTIME / "plans" / f"{approved['plan_id']}.json", patient_plan(approved))  # patient view (no text)
+        try:
+            qr_registry.save_plan(approved["plan_id"], patient_plan(approved), approved)  # survives restarts
+        except qr_registry.StoreError as e:
+            print(f"[qr] plan kept locally only (Supabase: {e})", file=sys.stderr, flush=True)
         _save(RUNTIME / "reviews" / f"{rid}.json", _state(rid, s))
         # ElevenLabs audio in the patient's language, made now so the first tap plays at once.
         from backend.api.voice_routes import approved_scripts
@@ -310,6 +314,7 @@ def create_app() -> Flask:
     @app.get("/api/plans/<plan_id>")
     def plan(plan_id):
         path = RUNTIME / "plans" / f"{Path(plan_id).name}.json"
+        qr_registry.ensure_local(RUNTIME, plan_id)
         try:
             link = qr_registry.lookup(RUNTIME, plan_id)
         except qr_registry.StoreError as e:
@@ -372,11 +377,26 @@ def create_app() -> Flask:
     @app.get("/")
     @app.get("/<path:asset>")
     def website(asset: str = ""):
-        if asset.startswith("api/") or not (dist / "index.html").is_file():
+        if asset.startswith("api/"):
             abort(404)
-        target = (dist / asset).resolve()
-        if asset and target.is_file() and target.is_relative_to(dist):
-            return send_file(target)
-        return send_file(dist / "index.html")
+        # The patient and caregiver apps, built next to the pharmacist site: /patient/ and /caregiver/.
+        root = dist
+        for prefix, env, folder in (("patient", "DAWAI_PATIENT_DIST", "patient-dist"),
+                                    ("caregiver", "DAWAI_CAREGIVER_DIST", "caregiver-dist")):
+            if asset == prefix:
+                return redirect(f"/{prefix}/" + (f"?{request.query_string.decode()}" if request.query_string else ""))
+            if asset.startswith(prefix + "/"):
+                root = Path(os.getenv(env, ROOT / "frontend" / folder)).resolve()
+                asset = asset[len(prefix) + 1:]
+                break
+        if not (root / "index.html").is_file():
+            abort(404)
+        target = (root / asset).resolve()
+        if asset and target.is_file() and target.is_relative_to(root):
+            resp = send_file(target)
+            if target.name == "sw.js":
+                resp.headers["Cache-Control"] = "no-cache"      # phones pick up a new service worker
+            return resp
+        return send_file(root / "index.html")
 
     return app

@@ -51,7 +51,7 @@ import pytest
 
 @pytest.fixture()
 def fake_supabase(monkeypatch):
-    rows, seen = {}, []
+    rows, seen, plans = {}, [], {}
 
     class H(BaseHTTPRequestHandler):
         def log_message(self, *a):
@@ -63,15 +63,21 @@ def fake_supabase(monkeypatch):
 
         def do_POST(self):
             body = _json.loads(self.rfile.read(int(self.headers["Content-Length"])))
-            if not self._auth_ok() or urlparse(self.path).path != "/rest/v1/qr_links":
+            table = urlparse(self.path).path.removeprefix("/rest/v1/")
+            if not self._auth_ok() or table not in ("qr_links", "plans"):
                 self.send_response(401); self.end_headers(); return
-            rows[body["token"]] = body
+            if table == "qr_links":
+                rows[body["token"]] = body
+            else:
+                plans[body["plan_id"]] = body
             self.send_response(201); self.end_headers()
 
         def do_GET(self):
             q = parse_qs(urlparse(self.path).query)
-            tok = q["token"][0].removeprefix("eq.")
-            out = [rows[tok]] if tok in rows and self._auth_ok() else []
+            table = urlparse(self.path).path.removeprefix("/rest/v1/")
+            src, field = (rows, "token") if table == "qr_links" else (plans, "plan_id")
+            tok = q[field][0].removeprefix("eq.")
+            out = [src[tok]] if tok in src and self._auth_ok() else []
             data = _json.dumps(out).encode()
             self.send_response(200); self.send_header("Content-Type", "application/json"); self.end_headers()
             self.wfile.write(data)
@@ -80,6 +86,7 @@ def fake_supabase(monkeypatch):
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     monkeypatch.setenv("SUPABASE_URL", f"http://127.0.0.1:{srv.server_port}")
     monkeypatch.setenv("SUPABASE_SERVICE_ROLE_KEY", "service-key")
+    H.plans = plans
     yield rows, seen
     srv.shutdown()
 
@@ -106,3 +113,14 @@ def test_supabase_down_means_no_approval(client, monkeypatch):
     after = client.get(f"/api/prescriptions/{state['review_id']}").get_json()
     assert after["approved"] is False and after["can_approve"] is True       # pharmacist can retry
     assert not list((api.RUNTIME / "plans").glob("*.json")) if (api.RUNTIME / "plans").exists() else True
+
+
+def test_plan_survives_a_server_restart_via_supabase(client, fake_supabase):
+    rid, pid = _approve(client)
+    before = client.get(f"/api/plans/{pid}").get_json()
+    for folder in ("plans", "approved"):
+        (api.RUNTIME / folder / f"{pid}.json").unlink()                     # free host wiped its disk
+    assert client.get(f"/api/plans/{pid}").get_json() == before
+    assert client.get(f"/api/plans/{pid}/voice").status_code == 200
+    code = client.post(f"/api/plans/{pid}/caregiver-invite").get_json()["invite_code"]
+    assert client.get(f"/api/caregiver/{code}").status_code == 200

@@ -61,6 +61,8 @@ def _save(path: Path, data) -> None:
 def _plan_or_404(plan_id: str) -> dict:
     if not PLAN_ID.match(plan_id or ""):
         abort(404, "no approved plan with this id")
+    from backend.api import qr_registry
+    qr_registry.ensure_local(_runtime(), plan_id)
     plan = _read(_runtime() / "plans" / f"{plan_id}.json", None)
     if plan is None:
         abort(404, "no approved plan with this id")

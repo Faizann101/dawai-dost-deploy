@@ -1,0 +1,20 @@
+# Render Blueprint: Dashboard > New > Blueprint > pick this repository. One web service from the Dockerfile.
+# Secret values are asked for in the Render dashboard (sync: false); they are never stored in the repo.
+services:
+  - type: web
+    name: dawai-dost
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/voice/status
+    envVars:
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: ELEVENLABS_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: DAWAI_LANGUAGES
+        value: en,hi

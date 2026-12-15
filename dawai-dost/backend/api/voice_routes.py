@@ -75,6 +75,8 @@ def _approved(plan_id: str) -> dict:
     from backend.api.companion import PLAN_ID
     if not PLAN_ID.match(plan_id or ""):
         abort(404, "no approved plan with this id")
+    from backend.api import qr_registry
+    qr_registry.ensure_local(_runtime(), plan_id)
     path = _runtime() / "approved" / f"{plan_id}.json"
     if not path.is_file():
         abort(404, "no approved plan with this id")

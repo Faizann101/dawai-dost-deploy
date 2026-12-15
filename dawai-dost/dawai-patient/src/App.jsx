@@ -24,7 +24,15 @@ import { BottomNav } from './components/BottomNav';
 const MOCK =
   import.meta.env.VITE_MOCK === '1' ||
   (typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('mock') === '1');
-const CAREGIVER_APP_URL = import.meta.env.VITE_CAREGIVER_APP_URL || '';
+// Deployed together (one site): the caregiver app lives at /caregiver/ next to this one.
+const CAREGIVER_APP_URL = (() => {
+  const v = import.meta.env.VITE_CAREGIVER_APP_URL || (import.meta.env.DEV ? '' : '../caregiver/');
+  try {
+    return v ? new URL(v, window.location.href).href : '';
+  } catch {
+    return v;
+  }
+})();
 const SYNC_EVERY_MS = 60000;
 
 function loadInitialUser() {
