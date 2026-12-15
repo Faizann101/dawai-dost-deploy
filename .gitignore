@@ -14,3 +14,5 @@ __pycache__/
 .pytest_cache/
 data/runtime/
 # (these two files are also left out of the v5 packages; keep your own copies outside this folder)
+
+.adaption_key.txt
