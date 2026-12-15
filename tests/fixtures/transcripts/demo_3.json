@@ -1,0 +1,23 @@
+{
+  "prescription_id": "rx_demo_3",
+  "source": "manual",
+  "_note": "The exact lines printed on the synthetic demo image.",
+  "lines": [
+    {
+      "line_index": 1,
+      "text": "Tab Montair LC 1-1-1 BD x 5 days"
+    },
+    {
+      "line_index": 2,
+      "text": "Syp Benadryl TDS x 5 days"
+    },
+    {
+      "line_index": 3,
+      "text": "Tab Azithral 250 OD PC x 3 days"
+    },
+    {
+      "line_index": 4,
+      "text": "Tab Paracip 500 1-0-1 PC x ? days"
+    }
+  ]
+}

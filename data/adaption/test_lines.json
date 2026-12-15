@@ -1,0 +1,2924 @@
+[
+ {
+  "id": "t001",
+  "text": "Tablet Cefixime 200mg 1-x-1-x உணவுக்குப் பின் x 3 days",
+  "label": {
+   "medicine_name": "Cefixime 200mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 1.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 3,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern4",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t002",
+  "text": "SYP Levolin 5 ml BD x 7 days",
+  "label": {
+   "medicine_name": "Levolin",
+   "form": "syrup",
+   "dosage": {
+    "morning": 5.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 5.0
+   },
+   "dose_unit": "ml",
+   "food_relation": null,
+   "duration_days": 7,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "abbrev",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t003",
+  "text": "Tab. Vomikind 4 1-0-1 x 15 d",
+  "label": {
+   "medicine_name": "Vomikind 4",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 15,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "pattern3",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t004",
+  "text": "Tab. Gluconorm G1 BD bhojan ke baad x 1 week",
+  "label": {
+   "medicine_name": "Gluconorm G1",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 7,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "low_confidence"
+   ],
+   "reason_text": "Bd row: confirm food relation.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "abbrev",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t005",
+  "text": "Cap. Supradyn 1-0-0-1 sapadukku apram (15 days)",
+  "label": {
+   "medicine_name": "Supradyn",
+   "form": "capsule",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "capsule",
+   "food_relation": "after_food",
+   "duration_days": 15,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern4",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t006",
+  "text": "TAB Cilacar 10 सुबह 2, रात 2 खाने से पहले x 21 days",
+  "label": {
+   "medicine_name": "Cilacar 10",
+   "form": "tablet",
+   "dosage": {
+    "morning": 2.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 2.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": 21,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "words",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t007",
+  "text": "Tablet Olmezest 20 x-1-x before food x 1 wk",
+  "label": {
+   "medicine_name": "Olmezest 20",
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 1.0,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": 7,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern3",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t008",
+  "text": "Syrup Ibugesic Plus 5 ml morning + 5 ml afternoon + 5 ml night sapadukku apram",
+  "label": {
+   "medicine_name": "Ibugesic Plus",
+   "form": "syrup",
+   "dosage": {
+    "morning": 5.0,
+    "afternoon": 5.0,
+    "evening": 0.0,
+    "night": 5.0
+   },
+   "dose_unit": "ml",
+   "food_relation": "after_food",
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_duration"
+   ],
+   "reason_text": "Duration not stated.",
+   "flagged_fields": [
+    "duration_days"
+   ]
+  },
+  "style": "plus",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t009",
+  "text": "Tab Escitalopram 10mg OD sapadukku apram 3 naal",
+  "label": {
+   "medicine_name": "Escitalopram 10mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 3,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "abbrev",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t010",
+  "text": "TAB Bisoprolol 5mg subah 1, raat 1 khane ke saath",
+  "label": {
+   "medicine_name": "Bisoprolol 5mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "with_food",
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_duration"
+   ],
+   "reason_text": "Duration not stated.",
+   "flagged_fields": [
+    "duration_days"
+   ]
+  },
+  "style": "words",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t011",
+  "text": "Cap. Ampilox 0-1-0 after meals x 7 days",
+  "label": {
+   "medicine_name": "Ampilox",
+   "form": "capsule",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 1.0,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "capsule",
+   "food_relation": "after_food",
+   "duration_days": 7,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern3",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t012",
+  "text": "Tab. Okacet 0-1-0-0 sapadukku munnadi x 10 d",
+  "label": {
+   "medicine_name": "Okacet",
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 1.0,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": 10,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern4",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t013",
+  "text": "Tab. Deplatt 75 0 - 0 - 1 sapadukku apram for 10 days",
+  "label": {
+   "medicine_name": "Deplatt 75",
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 10,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern3",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t014",
+  "text": "Tab Rosuvastatin 10 mg 0-0-0-1 bhojan ke baad (3 days)",
+  "label": {
+   "medicine_name": "Rosuvastatin 10 mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 3,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern4",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t015",
+  "text": "Tab. Duolin x - 1 - x சாப்பிட்ட பின் for 15 days",
+  "label": {
+   "medicine_name": "Duolin",
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 1.0,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 15,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern3",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t016",
+  "text": "Tab Hifenac P HS khane ke saath",
+  "label": {
+   "medicine_name": "Hifenac P",
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "with_food",
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_duration"
+   ],
+   "reason_text": "Duration not stated.",
+   "flagged_fields": [
+    "duration_days"
+   ]
+  },
+  "style": "abbrev",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t017",
+  "text": "TAB Olmezest 20 0-0-0-2 any time",
+  "label": {
+   "medicine_name": "Olmezest 20",
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 2.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "any",
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_duration"
+   ],
+   "reason_text": "Duration not stated.",
+   "flagged_fields": [
+    "duration_days"
+   ]
+  },
+  "style": "pattern4",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t018",
+  "text": "Tab Esomeprazole 40mg 1-x-x (14 days)",
+  "label": {
+   "medicine_name": "Esomeprazole 40mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 14,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "pattern3",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t019",
+  "text": "Tab. Esomeprazole 40mg subah 2, raat 2 khane ke baad (5 days)",
+  "label": {
+   "medicine_name": "Esomeprazole 40mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 2.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 2.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 5,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "words",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t020",
+  "text": "Cap Duloxetine 30mg 1-1-1 sapadukku apram for 1 week",
+  "label": {
+   "medicine_name": "Duloxetine 30mg",
+   "form": "capsule",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 1.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "capsule",
+   "food_relation": "after_food",
+   "duration_days": 7,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern3",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t021",
+  "text": "Tablet Rosuvastatin 10 mg 1 tab PRN சாப்பிட்ட பின் x 1 wk",
+  "label": {
+   "medicine_name": "Rosuvastatin 10 mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": null,
+    "afternoon": null,
+    "evening": null,
+    "night": null
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 7,
+   "as_needed": true,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "prn",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t022",
+  "text": "Syrup Ibugesic Plus காலை 5 ml, மதியம் 5 ml, மாலை 5 ml, இரவு 5 ml 10 நாட்கள்",
+  "label": {
+   "medicine_name": "Ibugesic Plus",
+   "form": "syrup",
+   "dosage": {
+    "morning": 5.0,
+    "afternoon": 5.0,
+    "evening": 5.0,
+    "night": 5.0
+   },
+   "dose_unit": "ml",
+   "food_relation": null,
+   "duration_days": 10,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "words",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t023",
+  "text": "Tab Cefixime 200mg 1 - 0 - 1 x14d",
+  "label": {
+   "medicine_name": "Cefixime 200mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 14,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "pattern3",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t024",
+  "text": "TAB Gliclazide 80 mg OD x 3 days",
+  "label": {
+   "medicine_name": "Gliclazide 80 mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 3,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "abbrev",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t025",
+  "text": "Syp Delcon 10 ml night खाने के बाद x 7 d",
+  "label": {
+   "medicine_name": "Delcon",
+   "form": "syrup",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 10.0
+   },
+   "dose_unit": "ml",
+   "food_relation": "after_food",
+   "duration_days": 7,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "plus",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t026",
+  "text": "Tablet Ibuprofen 400 mg காலை 1, மதியம் 1, மாலை 1, இரவு 1 x 1 week",
+  "label": {
+   "medicine_name": "Ibuprofen 400 mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 1.0,
+    "evening": 1.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 7,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "words",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t027",
+  "text": "Tab Neurobion Forte BD (14 days)",
+  "label": {
+   "medicine_name": "Neurobion Forte",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 14,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "abbrev",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t028",
+  "text": "SYP Delcon 2.5 ml morning + 2.5 ml afternoon + 2.5 ml evening + 2.5 ml night (21 days)",
+  "label": {
+   "medicine_name": "Delcon",
+   "form": "syrup",
+   "dosage": {
+    "morning": 2.5,
+    "afternoon": 2.5,
+    "evening": 2.5,
+    "night": 2.5
+   },
+   "dose_unit": "ml",
+   "food_relation": null,
+   "duration_days": 21,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "plus",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t029",
+  "text": "Tab Duolin 1-x-1 khane ke saath 21 din",
+  "label": {
+   "medicine_name": "Duolin",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "with_food",
+   "duration_days": 21,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern3",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t030",
+  "text": "Tab. Escitalopram 10mg 0-1-0 before meals x 10 days",
+  "label": {
+   "medicine_name": "Escitalopram 10mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 1.0,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": 10,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern3",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t031",
+  "text": "Tab. Okacet 0 - 0 - 1 खाने से पहले x 1 wk",
+  "label": {
+   "medicine_name": "Okacet",
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": 7,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern3",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t032",
+  "text": "Tab Cilacar 10 2-2-2-2 before food x5d",
+  "label": {
+   "medicine_name": "Cilacar 10",
+   "form": "tablet",
+   "dosage": {
+    "morning": 2.0,
+    "afternoon": 2.0,
+    "evening": 2.0,
+    "night": 2.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": 5,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern4",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t033",
+  "text": "Tab Deplatt 75 x-x-x-1 khali pet for 5 days",
+  "label": {
+   "medicine_name": "Deplatt 75",
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": 5,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern4",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t034",
+  "text": "Tablet Vomikind 4 1 tab SOS not more than 2 a day bhojan ke baad x 10 d",
+  "label": {
+   "medicine_name": "Vomikind 4",
+   "form": "tablet",
+   "dosage": {
+    "morning": null,
+    "afternoon": null,
+    "evening": null,
+    "night": null
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 10,
+   "as_needed": true,
+   "max_per_day": 2.0,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "prn",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t035",
+  "text": "CAP Duloxetine 30mg 0-0-0-1",
+  "label": {
+   "medicine_name": "Duloxetine 30mg",
+   "form": "capsule",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "capsule",
+   "food_relation": null,
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation",
+    "ambiguous_duration"
+   ],
+   "reason_text": "Food relation not stated; duration not stated.",
+   "flagged_fields": [
+    "food_relation",
+    "duration_days"
+   ]
+  },
+  "style": "pattern4",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t036",
+  "text": "Tab Esomeprazole 40mg subah 1, dopahar 1, shaam 1, raat 1 for 7 days",
+  "label": {
+   "medicine_name": "Esomeprazole 40mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 1.0,
+    "evening": 1.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 7,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "words",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t037",
+  "text": "Tablet Duolin BD 5 din",
+  "label": {
+   "medicine_name": "Duolin",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 5,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "abbrev",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t038",
+  "text": "Tab Escitalopram 10mg 1 - 0 - 1 khali pet x 5 d",
+  "label": {
+   "medicine_name": "Escitalopram 10mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": 5,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern3",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t039",
+  "text": "Tab Cefixime 200mg 1 tab SOS max 3/day x10d",
+  "label": {
+   "medicine_name": "Cefixime 200mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": null,
+    "afternoon": null,
+    "evening": null,
+    "night": null
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 10,
+   "as_needed": true,
+   "max_per_day": 3.0,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "prn",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t040",
+  "text": "Cap. Sporlac subah 1, shaam 1 x30d",
+  "label": {
+   "medicine_name": "Sporlac",
+   "form": "capsule",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 1.0,
+    "night": 0.0
+   },
+   "dose_unit": "capsule",
+   "food_relation": null,
+   "duration_days": 30,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "words",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t041",
+  "text": "TAB Olmezest 20 1-x-x x 7 d",
+  "label": {
+   "medicine_name": "Olmezest 20",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 7,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "pattern3",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t042",
+  "text": "Tab. Okacet 1-x-1-x with food for 21 days",
+  "label": {
+   "medicine_name": "Okacet",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 1.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "with_food",
+   "duration_days": 21,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern4",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t043",
+  "text": "Tab Deplatt 75 2 tab BD before meals x5d",
+  "label": {
+   "medicine_name": "Deplatt 75",
+   "form": "tablet",
+   "dosage": {
+    "morning": 2.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 2.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": 5,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "low_confidence"
+   ],
+   "reason_text": "Bd row: confirm food relation.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "abbrev",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t044",
+  "text": "Tab. Deplatt 75 iravu 1 sapadukku apram x 5 days",
+  "label": {
+   "medicine_name": "Deplatt 75",
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 5,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "words",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t045",
+  "text": "Tab Rosuvastatin 10 mg 1-x-1-x sapadukku apram x 14 days",
+  "label": {
+   "medicine_name": "Rosuvastatin 10 mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 1.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 14,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern4",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t046",
+  "text": "SYP Levolin subah 5 ml, shaam 5 ml any time x10d",
+  "label": {
+   "medicine_name": "Levolin",
+   "form": "syrup",
+   "dosage": {
+    "morning": 5.0,
+    "afternoon": 0.0,
+    "evening": 5.0,
+    "night": 0.0
+   },
+   "dose_unit": "ml",
+   "food_relation": "any",
+   "duration_days": 10,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "words",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t047",
+  "text": "Tab. Hifenac P 1-x-1-x khane ke baad x 30 days",
+  "label": {
+   "medicine_name": "Hifenac P",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 1.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 30,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern4",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t048",
+  "text": "Tab Neurobion Forte HS after meals x 21 days",
+  "label": {
+   "medicine_name": "Neurobion Forte",
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 21,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "abbrev",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t049",
+  "text": "Tab. Neurobion Forte 1-0-1-0",
+  "label": {
+   "medicine_name": "Neurobion Forte",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 1.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation",
+    "ambiguous_duration"
+   ],
+   "reason_text": "Food relation not stated; duration not stated.",
+   "flagged_fields": [
+    "food_relation",
+    "duration_days"
+   ]
+  },
+  "style": "pattern4",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t050",
+  "text": "Cap Nexpro RD 1-1-1-1 before food x21d",
+  "label": {
+   "medicine_name": "Nexpro RD",
+   "form": "capsule",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 1.0,
+    "evening": 1.0,
+    "night": 1.0
+   },
+   "dose_unit": "capsule",
+   "food_relation": "before_food",
+   "duration_days": 21,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern4",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t051",
+  "text": "Tab. Duolin 1-x-1",
+  "label": {
+   "medicine_name": "Duolin",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation",
+    "ambiguous_duration"
+   ],
+   "reason_text": "Food relation not stated; duration not stated.",
+   "flagged_fields": [
+    "food_relation",
+    "duration_days"
+   ]
+  },
+  "style": "pattern3",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t052",
+  "text": "Tab Deplatt 75 1-1-1-1",
+  "label": {
+   "medicine_name": "Deplatt 75",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 1.0,
+    "evening": 1.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation",
+    "ambiguous_duration"
+   ],
+   "reason_text": "Food relation not stated; duration not stated.",
+   "flagged_fields": [
+    "food_relation",
+    "duration_days"
+   ]
+  },
+  "style": "pattern4",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t053",
+  "text": "Tab. Vomikind 4 காலை 1, இரவு 1 உணவுக்கு முன் for 15 days",
+  "label": {
+   "medicine_name": "Vomikind 4",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": 15,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "words",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t054",
+  "text": "Tablet Rosuvas 10 1-0-1-0 खाने से पहले (5 days)",
+  "label": {
+   "medicine_name": "Rosuvas 10",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 1.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": 5,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern4",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t055",
+  "text": "Cap Duloxetine 30mg 0-0-1 after food x 10 d",
+  "label": {
+   "medicine_name": "Duloxetine 30mg",
+   "form": "capsule",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "capsule",
+   "food_relation": "after_food",
+   "duration_days": 10,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern3",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t056",
+  "text": "Tablet Calpol 500 1-1-1-1 sapadukku apram x 30 d",
+  "label": {
+   "medicine_name": "Calpol 500",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 1.0,
+    "evening": 1.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 30,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern4",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t057",
+  "text": "Tab Calpol 500 1-0-1 AC x 5/7",
+  "label": {
+   "medicine_name": "Calpol 500",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": 5,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern3",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t058",
+  "text": "Tab. Esomeprazole 40mg BD சாப்பிட்ட பின் (7 days)",
+  "label": {
+   "medicine_name": "Esomeprazole 40mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 7,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "low_confidence"
+   ],
+   "reason_text": "Bd row: confirm food relation.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "abbrev",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t059",
+  "text": "Syp Tusq DX 10 ml HS bhojan ke baad",
+  "label": {
+   "medicine_name": "Tusq DX",
+   "form": "syrup",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 10.0
+   },
+   "dose_unit": "ml",
+   "food_relation": "after_food",
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_duration"
+   ],
+   "reason_text": "Duration not stated.",
+   "flagged_fields": [
+    "duration_days"
+   ]
+  },
+  "style": "abbrev",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t060",
+  "text": "Cap. Nexpro RD OD khane ke saath x 1 month",
+  "label": {
+   "medicine_name": "Nexpro RD",
+   "form": "capsule",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "capsule",
+   "food_relation": "with_food",
+   "duration_days": 30,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_duration"
+   ],
+   "reason_text": "30 days is approximate; prescription gives months.",
+   "flagged_fields": [
+    "duration_days"
+   ]
+  },
+  "style": "abbrev",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t061",
+  "text": "Tab Esomeprazole 40mg 1-x-1 உணவுக்குப் பின் for 1 week",
+  "label": {
+   "medicine_name": "Esomeprazole 40mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 7,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern3",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t062",
+  "text": "Tablet Cilacar 10 1-0-1-0 x 15 days",
+  "label": {
+   "medicine_name": "Cilacar 10",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 1.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 15,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "pattern4",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t063",
+  "text": "Tab Deplatt 75 kaalai 1 for 3 days",
+  "label": {
+   "medicine_name": "Deplatt 75",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 3,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "words",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t064",
+  "text": "Tab. Neurobion Forte 0-0-0-1 (5 days)",
+  "label": {
+   "medicine_name": "Neurobion Forte",
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 5,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "pattern4",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t065",
+  "text": "Tab Moxikind CV 625 1-1-1-1 x 3 mths",
+  "label": {
+   "medicine_name": "Moxikind CV 625",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 1.0,
+    "evening": 1.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 90,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation",
+    "ambiguous_duration"
+   ],
+   "reason_text": "Food relation not stated; 90 days is approximate; prescription gives months.",
+   "flagged_fields": [
+    "food_relation",
+    "duration_days"
+   ]
+  },
+  "style": "pattern4",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t066",
+  "text": "CAP Ampilox 0 - 1 - 0 x7d",
+  "label": {
+   "medicine_name": "Ampilox",
+   "form": "capsule",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 1.0,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "capsule",
+   "food_relation": null,
+   "duration_days": 7,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "pattern3",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t067",
+  "text": "Tab Olmezest 20 1 - 1 - 1 (15 days)",
+  "label": {
+   "medicine_name": "Olmezest 20",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 1.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 15,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "pattern3",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t068",
+  "text": "Syp Delcon 5 ml BD (7 days)",
+  "label": {
+   "medicine_name": "Delcon",
+   "form": "syrup",
+   "dosage": {
+    "morning": 5.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 5.0
+   },
+   "dose_unit": "ml",
+   "food_relation": null,
+   "duration_days": 7,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "abbrev",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t069",
+  "text": "TAB Calpol 500 1 tab SOS sapadukku munnadi (10 days)",
+  "label": {
+   "medicine_name": "Calpol 500",
+   "form": "tablet",
+   "dosage": {
+    "morning": null,
+    "afternoon": null,
+    "evening": null,
+    "night": null
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": 10,
+   "as_needed": true,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "prn",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t070",
+  "text": "Cap Ampilox 1-1-1-1 with food x 3/7",
+  "label": {
+   "medicine_name": "Ampilox",
+   "form": "capsule",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 1.0,
+    "evening": 1.0,
+    "night": 1.0
+   },
+   "dose_unit": "capsule",
+   "food_relation": "with_food",
+   "duration_days": 3,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern4",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t071",
+  "text": "TAB Bisoprolol 5mg 1-0-0-1 before food x 30 d",
+  "label": {
+   "medicine_name": "Bisoprolol 5mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": 30,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern4",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t072",
+  "text": "TAB Okacet 1-x-x-1 खाने के बाद",
+  "label": {
+   "medicine_name": "Okacet",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_duration"
+   ],
+   "reason_text": "Duration not stated.",
+   "flagged_fields": [
+    "duration_days"
+   ]
+  },
+  "style": "pattern4",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t073",
+  "text": "Tab Vomikind 4 1 tab SOS not more than 3 a day sapadukku apram x 5 days",
+  "label": {
+   "medicine_name": "Vomikind 4",
+   "form": "tablet",
+   "dosage": {
+    "morning": null,
+    "afternoon": null,
+    "evening": null,
+    "night": null
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 5,
+   "as_needed": true,
+   "max_per_day": 3.0,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "prn",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t074",
+  "text": "Tablet Duolin OD khane ke baad x5d",
+  "label": {
+   "medicine_name": "Duolin",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 5,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "abbrev",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t075",
+  "text": "Syp. Levolin 10 ml morning + 10 ml night AC x 30 d",
+  "label": {
+   "medicine_name": "Levolin",
+   "form": "syrup",
+   "dosage": {
+    "morning": 10.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 10.0
+   },
+   "dose_unit": "ml",
+   "food_relation": "before_food",
+   "duration_days": 30,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "plus",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t076",
+  "text": "Tab Olmezest 20 ½ tab OD x 15 days",
+  "label": {
+   "medicine_name": "Olmezest 20",
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.5,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 15,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "abbrev",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t077",
+  "text": "Syp Tusq DX 2.5 ml morning + 2.5 ml afternoon + 2.5 ml evening + 2.5 ml night AC (7 days)",
+  "label": {
+   "medicine_name": "Tusq DX",
+   "form": "syrup",
+   "dosage": {
+    "morning": 2.5,
+    "afternoon": 2.5,
+    "evening": 2.5,
+    "night": 2.5
+   },
+   "dose_unit": "ml",
+   "food_relation": "before_food",
+   "duration_days": 7,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "plus",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t078",
+  "text": "Tab Cilacar 10 HS",
+  "label": {
+   "medicine_name": "Cilacar 10",
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation",
+    "ambiguous_duration"
+   ],
+   "reason_text": "Food relation not stated; duration not stated.",
+   "flagged_fields": [
+    "food_relation",
+    "duration_days"
+   ]
+  },
+  "style": "abbrev",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t079",
+  "text": "Tablet Olmezest 20 BD खाने से पहले",
+  "label": {
+   "medicine_name": "Olmezest 20",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "low_confidence",
+    "ambiguous_duration"
+   ],
+   "reason_text": "Bd row: confirm food relation; duration not stated.",
+   "flagged_fields": [
+    "food_relation",
+    "duration_days"
+   ]
+  },
+  "style": "abbrev",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t080",
+  "text": "Tab Esomeprazole 40mg 1-x-1 சாப்பிட்ட பின்",
+  "label": {
+   "medicine_name": "Esomeprazole 40mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_duration"
+   ],
+   "reason_text": "Duration not stated.",
+   "flagged_fields": [
+    "duration_days"
+   ]
+  },
+  "style": "pattern3",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t081",
+  "text": "Tablet Okacet subah 1, raat 1 (30 days)",
+  "label": {
+   "medicine_name": "Okacet",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 30,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "words",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t082",
+  "text": "Cap. Nexpro RD 1 cap SOS max 2/day சாப்பிட்ட பின்",
+  "label": {
+   "medicine_name": "Nexpro RD",
+   "form": "capsule",
+   "dosage": {
+    "morning": null,
+    "afternoon": null,
+    "evening": null,
+    "night": null
+   },
+   "dose_unit": "capsule",
+   "food_relation": "after_food",
+   "duration_days": null,
+   "as_needed": true,
+   "max_per_day": 2.0,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_duration"
+   ],
+   "reason_text": "Duration not stated.",
+   "flagged_fields": [
+    "duration_days"
+   ]
+  },
+  "style": "prn",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t083",
+  "text": "Syp Ibugesic Plus 10 ml morning + 10 ml night khali pet (30 days)",
+  "label": {
+   "medicine_name": "Ibugesic Plus",
+   "form": "syrup",
+   "dosage": {
+    "morning": 10.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 10.0
+   },
+   "dose_unit": "ml",
+   "food_relation": "before_food",
+   "duration_days": 30,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "plus",
+  "lang": "hi",
+  "kind": "generated"
+ },
+ {
+  "id": "t084",
+  "text": "Tab. Olmezest 20 OD sapadukku munnadi x 6 mths",
+  "label": {
+   "medicine_name": "Olmezest 20",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": 180,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_duration"
+   ],
+   "reason_text": "180 days is approximate; prescription gives months.",
+   "flagged_fields": [
+    "duration_days"
+   ]
+  },
+  "style": "abbrev",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t085",
+  "text": "Syp. Delcon 5 ml OD x 5/7",
+  "label": {
+   "medicine_name": "Delcon",
+   "form": "syrup",
+   "dosage": {
+    "morning": 5.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "ml",
+   "food_relation": null,
+   "duration_days": 5,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "abbrev",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t086",
+  "text": "Tab. Cilacar 10 x-1-x-x sapadukku apram x 10 d",
+  "label": {
+   "medicine_name": "Cilacar 10",
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 1.0,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 10,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "pattern4",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t087",
+  "text": "Tablet Ibuprofen 400 mg kaalai 1, maalai 1 sapadukku munnadi (7 days)",
+  "label": {
+   "medicine_name": "Ibuprofen 400 mg",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 1.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": 7,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": false,
+   "reason_codes": [],
+   "reason_text": null,
+   "flagged_fields": []
+  },
+  "style": "words",
+  "lang": "ta",
+  "kind": "generated"
+ },
+ {
+  "id": "t088",
+  "text": "Tablet Pantocid 40 TDS",
+  "label": {
+   "medicine_name": "Pantocid 40",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 1.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation",
+    "ambiguous_duration"
+   ],
+   "reason_text": "Food relation not stated; duration not stated.",
+   "flagged_fields": [
+    "food_relation",
+    "duration_days"
+   ]
+  },
+  "style": "abbrev",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t089",
+  "text": "Tab. Rosuvas 10 1-x-1-x x 15 days",
+  "label": {
+   "medicine_name": "Rosuvas 10",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 1.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 15,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Food relation not stated.",
+   "flagged_fields": [
+    "food_relation"
+   ]
+  },
+  "style": "pattern4",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t090",
+  "text": "Cap Duloxetine 30mg 1-1-1",
+  "label": {
+   "medicine_name": "Duloxetine 30mg",
+   "form": "capsule",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 1.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "capsule",
+   "food_relation": null,
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_food_relation",
+    "ambiguous_duration"
+   ],
+   "reason_text": "Food relation not stated; duration not stated.",
+   "flagged_fields": [
+    "food_relation",
+    "duration_days"
+   ]
+  },
+  "style": "pattern3",
+  "lang": "en",
+  "kind": "generated"
+ },
+ {
+  "id": "t091",
+  "text": "Tab Razo 20 1-?-0 AC x 14 days",
+  "label": {
+   "medicine_name": "Razo 20",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": null,
+    "evening": 0.0,
+    "night": 0.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": 14,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "illegible_dose"
+   ],
+   "reason_text": "Middle dose position unreadable.",
+   "flagged_fields": [
+    "dosage"
+   ]
+  },
+  "style": "ambiguous",
+  "lang": "en",
+  "kind": "ambiguous"
+ },
+ {
+  "id": "t092",
+  "text": "Tab Calpol 500 thrice daily x 3 days",
+  "label": {
+   "medicine_name": "Calpol 500",
+   "form": "tablet",
+   "dosage": {
+    "morning": null,
+    "afternoon": null,
+    "evening": null,
+    "night": null
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 3,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_dose",
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Thrice daily does not fix the times; food relation not stated.",
+   "flagged_fields": [
+    "dosage",
+    "food_relation"
+   ]
+  },
+  "style": "ambiguous",
+  "lang": "en",
+  "kind": "ambiguous"
+ },
+ {
+  "id": "t093",
+  "text": "Syp Delcon TDS x 5 d",
+  "label": {
+   "medicine_name": "Delcon",
+   "form": "syrup",
+   "dosage": {
+    "morning": null,
+    "afternoon": null,
+    "evening": null,
+    "night": null
+   },
+   "dose_unit": null,
+   "food_relation": null,
+   "duration_days": 5,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_dose",
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Syrup amount not written; food relation not stated.",
+   "flagged_fields": [
+    "dosage",
+    "dose_unit",
+    "food_relation"
+   ]
+  },
+  "style": "ambiguous",
+  "lang": "en",
+  "kind": "ambiguous"
+ },
+ {
+  "id": "t094",
+  "text": "Tab Pantocid 40 1-0-1 PC. Dispense: 10",
+  "label": {
+   "medicine_name": "Pantocid 40",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_duration"
+   ],
+   "reason_text": "Dispense quantity is not a treatment duration.",
+   "flagged_fields": [
+    "duration_days"
+   ]
+  },
+  "style": "ambiguous",
+  "lang": "en",
+  "kind": "ambiguous"
+ },
+ {
+  "id": "t095",
+  "text": "Tab Cilacar 10 1-1-1 BD",
+  "label": {
+   "medicine_name": "Cilacar 10",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 1.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "conflicting_instructions",
+    "ambiguous_food_relation",
+    "ambiguous_duration"
+   ],
+   "reason_text": "Pattern 1-1-1 contradicts BD; food and duration not stated.",
+   "flagged_fields": [
+    "dosage",
+    "food_relation",
+    "duration_days"
+   ]
+  },
+  "style": "ambiguous",
+  "lang": "en",
+  "kind": "ambiguous"
+ },
+ {
+  "id": "t096",
+  "text": "Tab Hif?nac P 1-0-1 PC x 5 days",
+  "label": {
+   "medicine_name": "Hif?nac P",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": 5,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "illegible_name"
+   ],
+   "reason_text": "Medicine name partly unreadable.",
+   "flagged_fields": [
+    "medicine_name"
+   ]
+  },
+  "style": "ambiguous",
+  "lang": "en",
+  "kind": "ambiguous"
+ },
+ {
+  "id": "t097",
+  "text": "Cap Sporlac 1 Q12H x 5 days",
+  "label": {
+   "medicine_name": "Sporlac",
+   "form": "capsule",
+   "dosage": {
+    "morning": null,
+    "afternoon": null,
+    "evening": null,
+    "night": null
+   },
+   "dose_unit": "capsule",
+   "food_relation": null,
+   "duration_days": 5,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "unrecognized_shorthand",
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Every 12 hours cannot be mapped to times of day; food not stated.",
+   "flagged_fields": [
+    "dosage",
+    "food_relation"
+   ]
+  },
+  "style": "ambiguous",
+  "lang": "en",
+  "kind": "ambiguous"
+ },
+ {
+  "id": "t098",
+  "text": "Tab Duolin 0-0-1 सुबह भी x 7 days",
+  "label": {
+   "medicine_name": "Duolin",
+   "form": "tablet",
+   "dosage": {
+    "morning": null,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 7,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "conflicting_instructions",
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Note adds a morning dose to a night-only pattern.",
+   "flagged_fields": [
+    "dosage",
+    "food_relation"
+   ]
+  },
+  "style": "ambiguous",
+  "lang": "mixed",
+  "kind": "ambiguous"
+ },
+ {
+  "id": "t099",
+  "text": "Tab Rosuvas 10 0-0-1 PC continue",
+  "label": {
+   "medicine_name": "Rosuvas 10",
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "after_food",
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_duration"
+   ],
+   "reason_text": "Continue is open-ended; no duration.",
+   "flagged_fields": [
+    "duration_days"
+   ]
+  },
+  "style": "ambiguous",
+  "lang": "en",
+  "kind": "ambiguous"
+ },
+ {
+  "id": "t100",
+  "text": "Tab Vomikind 4 SOS iravu 1",
+  "label": {
+   "medicine_name": "Vomikind 4",
+   "form": "tablet",
+   "dosage": {
+    "morning": null,
+    "afternoon": null,
+    "evening": null,
+    "night": null
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": null,
+   "as_needed": null,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "conflicting_instructions",
+    "ambiguous_food_relation",
+    "ambiguous_duration"
+   ],
+   "reason_text": "SOS and a fixed night dose are both written.",
+   "flagged_fields": [
+    "dosage",
+    "as_needed",
+    "food_relation",
+    "duration_days"
+   ]
+  },
+  "style": "ambiguous",
+  "lang": "en",
+  "kind": "ambiguous"
+ },
+ {
+  "id": "t101",
+  "text": "Tab Gluconorm G1 1-0-1 AC x 1-2 months",
+  "label": {
+   "medicine_name": "Gluconorm G1",
+   "form": "tablet",
+   "dosage": {
+    "morning": 1.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": "before_food",
+   "duration_days": null,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "ambiguous_duration"
+   ],
+   "reason_text": "Duration given as a range.",
+   "flagged_fields": [
+    "duration_days"
+   ]
+  },
+  "style": "ambiguous",
+  "lang": "en",
+  "kind": "ambiguous"
+ },
+ {
+  "id": "t102",
+  "text": "Tab ?????? 0-0-1 x 10 days",
+  "label": {
+   "medicine_name": null,
+   "form": "tablet",
+   "dosage": {
+    "morning": 0.0,
+    "afternoon": 0.0,
+    "evening": 0.0,
+    "night": 1.0
+   },
+   "dose_unit": "tablet",
+   "food_relation": null,
+   "duration_days": 10,
+   "as_needed": false,
+   "max_per_day": null,
+   "needs_pharmacist": true,
+   "reason_codes": [
+    "illegible_name",
+    "ambiguous_food_relation"
+   ],
+   "reason_text": "Medicine name unreadable; food relation not stated.",
+   "flagged_fields": [
+    "medicine_name",
+    "food_relation"
+   ]
+  },
+  "style": "ambiguous",
+  "lang": "en",
+  "kind": "ambiguous"
+ }
+]

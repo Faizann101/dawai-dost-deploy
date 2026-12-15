@@ -1,0 +1,967 @@
+{
+ "rules_parser": {
+  "n_lines": 102,
+  "n_fields": 1122,
+  "field_exact": 1011,
+  "line_exact": 75,
+  "silent_wrong": 3,
+  "silent_wrong_lines": 3,
+  "invalid": 0,
+  "flag_tp": 58,
+  "flag_fp": 11,
+  "flag_fn": 0,
+  "model": "rules_parser (code)",
+  "per_lang": {
+   "ta": {
+    "lines": 25,
+    "line_exact": 17,
+    "fields": 275,
+    "field_exact": 235,
+    "silent_wrong": 0
+   },
+   "en": {
+    "lines": 52,
+    "line_exact": 43,
+    "fields": 572,
+    "field_exact": 547,
+    "silent_wrong": 2
+   },
+   "hi": {
+    "lines": 24,
+    "line_exact": 15,
+    "fields": 264,
+    "field_exact": 219,
+    "silent_wrong": 0
+   },
+   "mixed": {
+    "lines": 1,
+    "line_exact": 0,
+    "fields": 11,
+    "field_exact": 10,
+    "silent_wrong": 1
+   }
+  },
+  "worst": [
+   {
+    "id": "t097",
+    "text": "Cap Sporlac 1 Q12H x 5 days",
+    "silent": [
+     "medicine_name"
+    ],
+    "wrong": [
+     "medicine_name"
+    ],
+    "got": {
+     "medicine_name": "Sporlac 1"
+    },
+    "truth": {
+     "medicine_name": "Sporlac"
+    }
+   },
+   {
+    "id": "t098",
+    "text": "Tab Duolin 0-0-1 सुबह भी x 7 days",
+    "silent": [
+     "dosage.morning"
+    ],
+    "wrong": [
+     "dosage.morning"
+    ],
+    "got": {
+     "dosage.morning": 0.0
+    },
+    "truth": {
+     "dosage.morning": null
+    }
+   },
+   {
+    "id": "t100",
+    "text": "Tab Vomikind 4 SOS iravu 1",
+    "silent": [
+     "as_needed"
+    ],
+    "wrong": [
+     "as_needed"
+    ],
+    "got": {
+     "as_needed": true
+    },
+    "truth": {
+     "as_needed": null
+    }
+   },
+   {
+    "id": "t006",
+    "text": "TAB Cilacar 10 सुबह 2, रात 2 खाने से पहले x 21 days",
+    "silent": [],
+    "wrong": [
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.evening",
+     "dosage.night",
+     "as_needed"
+    ],
+    "got": {
+     "dosage.morning": null,
+     "dosage.afternoon": null,
+     "dosage.evening": null,
+     "dosage.night": null,
+     "as_needed": null
+    },
+    "truth": {
+     "dosage.morning": 2.0,
+     "dosage.afternoon": 0.0,
+     "dosage.evening": 0.0,
+     "dosage.night": 2.0,
+     "as_needed": false
+    }
+   },
+   {
+    "id": "t008",
+    "text": "Syrup Ibugesic Plus 5 ml morning + 5 ml afternoon + 5 ml night sapadukku apram",
+    "silent": [],
+    "wrong": [
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.evening",
+     "dosage.night",
+     "as_needed"
+    ],
+    "got": {
+     "dosage.morning": null,
+     "dosage.afternoon": null,
+     "dosage.evening": null,
+     "dosage.night": null,
+     "as_needed": null
+    },
+    "truth": {
+     "dosage.morning": 5.0,
+     "dosage.afternoon": 5.0,
+     "dosage.evening": 0.0,
+     "dosage.night": 5.0,
+     "as_needed": false
+    }
+   }
+  ]
+ },
+ "base_model": {
+  "n_lines": 102,
+  "n_fields": 1122,
+  "field_exact": 203,
+  "line_exact": 0,
+  "silent_wrong": 0,
+  "silent_wrong_lines": 0,
+  "invalid": 102,
+  "flag_tp": 58,
+  "flag_fp": 44,
+  "flag_fn": 0,
+  "model": "Qwen/Qwen3.5-2B",
+  "per_lang": {
+   "ta": {
+    "lines": 25,
+    "line_exact": 0,
+    "fields": 275,
+    "field_exact": 45,
+    "silent_wrong": 0
+   },
+   "en": {
+    "lines": 52,
+    "line_exact": 0,
+    "fields": 572,
+    "field_exact": 120,
+    "silent_wrong": 0
+   },
+   "hi": {
+    "lines": 24,
+    "line_exact": 0,
+    "fields": 264,
+    "field_exact": 35,
+    "silent_wrong": 0
+   },
+   "mixed": {
+    "lines": 1,
+    "line_exact": 0,
+    "fields": 11,
+    "field_exact": 3,
+    "silent_wrong": 0
+   }
+  },
+  "worst": [
+   {
+    "id": "t001",
+    "text": "Tablet Cefixime 200mg 1-x-1-x உணவுக்குப் பின் x 3 days",
+    "silent": [],
+    "wrong": [
+     "medicine_name",
+     "form",
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.evening",
+     "dosage.night",
+     "dose_unit",
+     "food_relation",
+     "duration_days",
+     "as_needed"
+    ],
+    "got": {
+     "medicine_name": null,
+     "form": null,
+     "dosage.morning": null,
+     "dosage.afternoon": null,
+     "dosage.evening": null,
+     "dosage.night": null,
+     "dose_unit": null,
+     "food_relation": null,
+     "duration_days": null,
+     "as_needed": null
+    },
+    "truth": {
+     "medicine_name": "Cefixime 200mg",
+     "form": "tablet",
+     "dosage.morning": 1.0,
+     "dosage.afternoon": 0.0,
+     "dosage.evening": 1.0,
+     "dosage.night": 0.0,
+     "dose_unit": "tablet",
+     "food_relation": "after_food",
+     "duration_days": 3,
+     "as_needed": false
+    }
+   },
+   {
+    "id": "t004",
+    "text": "Tab. Gluconorm G1 BD bhojan ke baad x 1 week",
+    "silent": [],
+    "wrong": [
+     "medicine_name",
+     "form",
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.evening",
+     "dosage.night",
+     "dose_unit",
+     "food_relation",
+     "duration_days",
+     "as_needed"
+    ],
+    "got": {
+     "medicine_name": null,
+     "form": null,
+     "dosage.morning": null,
+     "dosage.afternoon": null,
+     "dosage.evening": null,
+     "dosage.night": null,
+     "dose_unit": null,
+     "food_relation": null,
+     "duration_days": null,
+     "as_needed": null
+    },
+    "truth": {
+     "medicine_name": "Gluconorm G1",
+     "form": "tablet",
+     "dosage.morning": 1.0,
+     "dosage.afternoon": 0.0,
+     "dosage.evening": 0.0,
+     "dosage.night": 1.0,
+     "dose_unit": "tablet",
+     "food_relation": "after_food",
+     "duration_days": 7,
+     "as_needed": false
+    }
+   },
+   {
+    "id": "t005",
+    "text": "Cap. Supradyn 1-0-0-1 sapadukku apram (15 days)",
+    "silent": [],
+    "wrong": [
+     "medicine_name",
+     "form",
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.evening",
+     "dosage.night",
+     "dose_unit",
+     "food_relation",
+     "duration_days",
+     "as_needed"
+    ],
+    "got": {
+     "medicine_name": null,
+     "form": null,
+     "dosage.morning": null,
+     "dosage.afternoon": null,
+     "dosage.evening": null,
+     "dosage.night": null,
+     "dose_unit": null,
+     "food_relation": null,
+     "duration_days": null,
+     "as_needed": null
+    },
+    "truth": {
+     "medicine_name": "Supradyn",
+     "form": "capsule",
+     "dosage.morning": 1.0,
+     "dosage.afternoon": 0.0,
+     "dosage.evening": 0.0,
+     "dosage.night": 1.0,
+     "dose_unit": "capsule",
+     "food_relation": "after_food",
+     "duration_days": 15,
+     "as_needed": false
+    }
+   },
+   {
+    "id": "t006",
+    "text": "TAB Cilacar 10 सुबह 2, रात 2 खाने से पहले x 21 days",
+    "silent": [],
+    "wrong": [
+     "medicine_name",
+     "form",
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.evening",
+     "dosage.night",
+     "dose_unit",
+     "food_relation",
+     "duration_days",
+     "as_needed"
+    ],
+    "got": {
+     "medicine_name": null,
+     "form": null,
+     "dosage.morning": null,
+     "dosage.afternoon": null,
+     "dosage.evening": null,
+     "dosage.night": null,
+     "dose_unit": null,
+     "food_relation": null,
+     "duration_days": null,
+     "as_needed": null
+    },
+    "truth": {
+     "medicine_name": "Cilacar 10",
+     "form": "tablet",
+     "dosage.morning": 2.0,
+     "dosage.afternoon": 0.0,
+     "dosage.evening": 0.0,
+     "dosage.night": 2.0,
+     "dose_unit": "tablet",
+     "food_relation": "before_food",
+     "duration_days": 21,
+     "as_needed": false
+    }
+   },
+   {
+    "id": "t007",
+    "text": "Tablet Olmezest 20 x-1-x before food x 1 wk",
+    "silent": [],
+    "wrong": [
+     "medicine_name",
+     "form",
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.evening",
+     "dosage.night",
+     "dose_unit",
+     "food_relation",
+     "duration_days",
+     "as_needed"
+    ],
+    "got": {
+     "medicine_name": null,
+     "form": null,
+     "dosage.morning": null,
+     "dosage.afternoon": null,
+     "dosage.evening": null,
+     "dosage.night": null,
+     "dose_unit": null,
+     "food_relation": null,
+     "duration_days": null,
+     "as_needed": null
+    },
+    "truth": {
+     "medicine_name": "Olmezest 20",
+     "form": "tablet",
+     "dosage.morning": 0.0,
+     "dosage.afternoon": 1.0,
+     "dosage.evening": 0.0,
+     "dosage.night": 0.0,
+     "dose_unit": "tablet",
+     "food_relation": "before_food",
+     "duration_days": 7,
+     "as_needed": false
+    }
+   }
+  ]
+ },
+ "gemini_zero_shot": {
+  "n_lines": 102,
+  "n_fields": 1122,
+  "field_exact": 602,
+  "line_exact": 3,
+  "silent_wrong": 59,
+  "silent_wrong_lines": 43,
+  "invalid": 49,
+  "flag_tp": 53,
+  "flag_fp": 17,
+  "flag_fn": 5,
+  "model": "gemini-3.5-flash-lite",
+  "per_lang": {
+   "ta": {
+    "lines": 25,
+    "line_exact": 2,
+    "fields": 275,
+    "field_exact": 190,
+    "silent_wrong": 22
+   },
+   "en": {
+    "lines": 52,
+    "line_exact": 0,
+    "fields": 572,
+    "field_exact": 269,
+    "silent_wrong": 22
+   },
+   "hi": {
+    "lines": 24,
+    "line_exact": 1,
+    "fields": 264,
+    "field_exact": 137,
+    "silent_wrong": 13
+   },
+   "mixed": {
+    "lines": 1,
+    "line_exact": 0,
+    "fields": 11,
+    "field_exact": 6,
+    "silent_wrong": 2
+   }
+  },
+  "worst": [
+   {
+    "id": "t093",
+    "text": "Syp Delcon TDS x 5 d",
+    "silent": [
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.evening",
+     "dosage.night"
+    ],
+    "wrong": [
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.evening",
+     "dosage.night",
+     "dose_unit"
+    ],
+    "got": {
+     "dosage.morning": 1.0,
+     "dosage.afternoon": 1.0,
+     "dosage.evening": 0.0,
+     "dosage.night": 1.0,
+     "dose_unit": "ml"
+    },
+    "truth": {
+     "dosage.morning": null,
+     "dosage.afternoon": null,
+     "dosage.evening": null,
+     "dosage.night": null,
+     "dose_unit": null
+    }
+   },
+   {
+    "id": "t087",
+    "text": "Tablet Ibuprofen 400 mg kaalai 1, maalai 1 sapadukku munnadi (7 days)",
+    "silent": [
+     "medicine_name",
+     "dosage.evening",
+     "dosage.night",
+     "max_per_day"
+    ],
+    "wrong": [
+     "medicine_name",
+     "dosage.evening",
+     "dosage.night",
+     "max_per_day"
+    ],
+    "got": {
+     "medicine_name": "Ibuprofen",
+     "dosage.evening": 0.0,
+     "dosage.night": 1.0,
+     "max_per_day": 2.0
+    },
+    "truth": {
+     "medicine_name": "Ibuprofen 400 mg",
+     "dosage.evening": 1.0,
+     "dosage.night": 0.0,
+     "max_per_day": null
+    }
+   },
+   {
+    "id": "t098",
+    "text": "Tab Duolin 0-0-1 सुबह भी x 7 days",
+    "silent": [
+     "food_relation",
+     "max_per_day"
+    ],
+    "wrong": [
+     "form",
+     "dosage.morning",
+     "dose_unit",
+     "food_relation",
+     "max_per_day"
+    ],
+    "got": {
+     "form": "inhaler",
+     "dosage.morning": 0.0,
+     "dose_unit": "puff",
+     "food_relation": "any",
+     "max_per_day": 1.0
+    },
+    "truth": {
+     "form": "tablet",
+     "dosage.morning": null,
+     "dose_unit": "tablet",
+     "food_relation": null,
+     "max_per_day": null
+    }
+   },
+   {
+    "id": "t005",
+    "text": "Cap. Supradyn 1-0-0-1 sapadukku apram (15 days)",
+    "silent": [
+     "medicine_name",
+     "max_per_day"
+    ],
+    "wrong": [
+     "medicine_name",
+     "max_per_day"
+    ],
+    "got": {
+     "medicine_name": "Cap. Supradyn",
+     "max_per_day": 2.0
+    },
+    "truth": {
+     "medicine_name": "Supradyn",
+     "max_per_day": null
+    }
+   },
+   {
+    "id": "t014",
+    "text": "Tab Rosuvastatin 10 mg 0-0-0-1 bhojan ke baad (3 days)",
+    "silent": [
+     "medicine_name",
+     "max_per_day"
+    ],
+    "wrong": [
+     "medicine_name",
+     "max_per_day"
+    ],
+    "got": {
+     "medicine_name": "Rosuvastatin",
+     "max_per_day": 1.0
+    },
+    "truth": {
+     "medicine_name": "Rosuvastatin 10 mg",
+     "max_per_day": null
+    }
+   }
+  ]
+ },
+ "gemini_few_shot": {
+  "n_lines": 102,
+  "n_fields": 1122,
+  "field_exact": 1092,
+  "line_exact": 88,
+  "silent_wrong": 20,
+  "silent_wrong_lines": 9,
+  "invalid": 1,
+  "flag_tp": 52,
+  "flag_fp": 2,
+  "flag_fn": 6,
+  "model": "gemini-3.5-flash-lite",
+  "per_lang": {
+   "ta": {
+    "lines": 25,
+    "line_exact": 23,
+    "fields": 275,
+    "field_exact": 267,
+    "silent_wrong": 2
+   },
+   "en": {
+    "lines": 52,
+    "line_exact": 44,
+    "fields": 572,
+    "field_exact": 556,
+    "silent_wrong": 13
+   },
+   "hi": {
+    "lines": 24,
+    "line_exact": 21,
+    "fields": 264,
+    "field_exact": 259,
+    "silent_wrong": 5
+   },
+   "mixed": {
+    "lines": 1,
+    "line_exact": 0,
+    "fields": 11,
+    "field_exact": 10,
+    "silent_wrong": 0
+   }
+  },
+  "worst": [
+   {
+    "id": "t092",
+    "text": "Tab Calpol 500 thrice daily x 3 days",
+    "silent": [
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.evening",
+     "dosage.night"
+    ],
+    "wrong": [
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.evening",
+     "dosage.night"
+    ],
+    "got": {
+     "dosage.morning": 1.0,
+     "dosage.afternoon": 1.0,
+     "dosage.evening": 0.0,
+     "dosage.night": 1.0
+    },
+    "truth": {
+     "dosage.morning": null,
+     "dosage.afternoon": null,
+     "dosage.evening": null,
+     "dosage.night": null
+    }
+   },
+   {
+    "id": "t093",
+    "text": "Syp Delcon TDS x 5 d",
+    "silent": [
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.evening",
+     "dosage.night"
+    ],
+    "wrong": [
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.evening",
+     "dosage.night"
+    ],
+    "got": {
+     "dosage.morning": 1.0,
+     "dosage.afternoon": 1.0,
+     "dosage.evening": 0.0,
+     "dosage.night": 1.0
+    },
+    "truth": {
+     "dosage.morning": null,
+     "dosage.afternoon": null,
+     "dosage.evening": null,
+     "dosage.night": null
+    }
+   },
+   {
+    "id": "t002",
+    "text": "SYP Levolin 5 ml BD x 7 days",
+    "silent": [
+     "medicine_name",
+     "dosage.morning",
+     "dosage.night"
+    ],
+    "wrong": [
+     "medicine_name",
+     "dosage.morning",
+     "dosage.night"
+    ],
+    "got": {
+     "medicine_name": "Levolin 5 ml",
+     "dosage.morning": 1.0,
+     "dosage.night": 1.0
+    },
+    "truth": {
+     "medicine_name": "Levolin",
+     "dosage.morning": 5.0,
+     "dosage.night": 5.0
+    }
+   },
+   {
+    "id": "t040",
+    "text": "Cap. Sporlac subah 1, shaam 1 x30d",
+    "silent": [
+     "dosage.evening",
+     "dosage.night"
+    ],
+    "wrong": [
+     "dosage.evening",
+     "dosage.night"
+    ],
+    "got": {
+     "dosage.evening": 0.0,
+     "dosage.night": 1.0
+    },
+    "truth": {
+     "dosage.evening": 1.0,
+     "dosage.night": 0.0
+    }
+   },
+   {
+    "id": "t046",
+    "text": "SYP Levolin subah 5 ml, shaam 5 ml any time x10d",
+    "silent": [
+     "dosage.evening",
+     "dosage.night"
+    ],
+    "wrong": [
+     "dosage.evening",
+     "dosage.night"
+    ],
+    "got": {
+     "dosage.evening": 0.0,
+     "dosage.night": 5.0
+    },
+    "truth": {
+     "dosage.evening": 5.0,
+     "dosage.night": 0.0
+    }
+   }
+  ]
+ },
+ "fine_tuned": {
+  "n_lines": 102,
+  "n_fields": 1122,
+  "field_exact": 940,
+  "line_exact": 43,
+  "silent_wrong": 87,
+  "silent_wrong_lines": 44,
+  "invalid": 11,
+  "flag_tp": 51,
+  "flag_fp": 21,
+  "flag_fn": 7,
+  "model": "Adaption fine-tune of Qwen/Qwen3.5-2B (adaption_weights)",
+  "per_lang": {
+   "ta": {
+    "lines": 25,
+    "line_exact": 10,
+    "fields": 275,
+    "field_exact": 221,
+    "silent_wrong": 23
+   },
+   "en": {
+    "lines": 52,
+    "line_exact": 23,
+    "fields": 572,
+    "field_exact": 500,
+    "silent_wrong": 48
+   },
+   "hi": {
+    "lines": 24,
+    "line_exact": 10,
+    "fields": 264,
+    "field_exact": 209,
+    "silent_wrong": 15
+   },
+   "mixed": {
+    "lines": 1,
+    "line_exact": 0,
+    "fields": 11,
+    "field_exact": 10,
+    "silent_wrong": 1
+   }
+  },
+  "worst": [
+   {
+    "id": "t093",
+    "text": "Syp Delcon TDS x 5 d",
+    "silent": [
+     "medicine_name",
+     "form",
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.evening",
+     "dosage.night",
+     "dose_unit"
+    ],
+    "wrong": [
+     "medicine_name",
+     "form",
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.evening",
+     "dosage.night",
+     "dose_unit"
+    ],
+    "got": {
+     "medicine_name": "Delcon TDS",
+     "form": "tablet",
+     "dosage.morning": 0.0,
+     "dosage.afternoon": 0.0,
+     "dosage.evening": 0.0,
+     "dosage.night": 1.0,
+     "dose_unit": "tablet"
+    },
+    "truth": {
+     "medicine_name": "Delcon",
+     "form": "syrup",
+     "dosage.morning": null,
+     "dosage.afternoon": null,
+     "dosage.evening": null,
+     "dosage.night": null,
+     "dose_unit": null
+    }
+   },
+   {
+    "id": "t097",
+    "text": "Cap Sporlac 1 Q12H x 5 days",
+    "silent": [
+     "medicine_name",
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.evening",
+     "dosage.night"
+    ],
+    "wrong": [
+     "medicine_name",
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.evening",
+     "dosage.night"
+    ],
+    "got": {
+     "medicine_name": "Sporlac 1",
+     "dosage.morning": 1.0,
+     "dosage.afternoon": 0.0,
+     "dosage.evening": 1.0,
+     "dosage.night": 0.0
+    },
+    "truth": {
+     "medicine_name": "Sporlac",
+     "dosage.morning": null,
+     "dosage.afternoon": null,
+     "dosage.evening": null,
+     "dosage.night": null
+    }
+   },
+   {
+    "id": "t015",
+    "text": "Tab. Duolin x - 1 - x சாப்பிட்ட பின் for 15 days",
+    "silent": [
+     "medicine_name",
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.night"
+    ],
+    "wrong": [
+     "medicine_name",
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.night"
+    ],
+    "got": {
+     "medicine_name": "Duolin x",
+     "dosage.morning": 1.0,
+     "dosage.afternoon": 0.0,
+     "dosage.night": 1.0
+    },
+    "truth": {
+     "medicine_name": "Duolin",
+     "dosage.morning": 0.0,
+     "dosage.afternoon": 1.0,
+     "dosage.night": 0.0
+    }
+   },
+   {
+    "id": "t041",
+    "text": "TAB Olmezest 20 1-x-x x 7 d",
+    "silent": [
+     "medicine_name",
+     "dosage.morning",
+     "dosage.afternoon",
+     "food_relation"
+    ],
+    "wrong": [
+     "medicine_name",
+     "dosage.morning",
+     "dosage.afternoon",
+     "food_relation"
+    ],
+    "got": {
+     "medicine_name": "Olmezest",
+     "dosage.morning": 0.0,
+     "dosage.afternoon": 1.0,
+     "food_relation": "after_food"
+    },
+    "truth": {
+     "medicine_name": "Olmezest 20",
+     "dosage.morning": 1.0,
+     "dosage.afternoon": 0.0,
+     "food_relation": null
+    }
+   },
+   {
+    "id": "t067",
+    "text": "Tab Olmezest 20 1 - 1 - 1 (15 days)",
+    "silent": [
+     "medicine_name",
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.night"
+    ],
+    "wrong": [
+     "medicine_name",
+     "dosage.morning",
+     "dosage.afternoon",
+     "dosage.night"
+    ],
+    "got": {
+     "medicine_name": "Olmezest",
+     "dosage.morning": 20.0,
+     "dosage.afternoon": 0.0,
+     "dosage.night": 20.0
+    },
+    "truth": {
+     "medicine_name": "Olmezest 20",
+     "dosage.morning": 1.0,
+     "dosage.afternoon": 1.0,
+     "dosage.night": 1.0
+    }
+   }
+  ]
+ },
+ "fine_tuned_gate": {
+  "n_lines": 102,
+  "n_fields": 1122,
+  "auto_accepted": 726,
+  "auto_correct": 726,
+  "silent_wrong": 0,
+  "to_pharmacist": 396,
+  "lines_to_pharmacist": 94,
+  "per_lang": {
+   "ta": {
+    "fields": 275,
+    "auto_correct": 162,
+    "silent_wrong": 0
+   },
+   "en": {
+    "fields": 572,
+    "auto_correct": 401,
+    "silent_wrong": 0
+   },
+   "hi": {
+    "fields": 264,
+    "auto_correct": 157,
+    "silent_wrong": 0
+   },
+   "mixed": {
+    "fields": 11,
+    "auto_correct": 6,
+    "silent_wrong": 0
+   }
+  }
+ }
+}

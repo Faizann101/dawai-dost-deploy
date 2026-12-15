@@ -24,6 +24,7 @@ from __future__ import annotations
 import json
 import os
 import secrets
+import sys
 import tempfile
 from pathlib import Path
 from threading import Lock
@@ -32,20 +33,21 @@ from flask import Flask, abort, jsonify, request, send_file
 
 from backend.gate.agreement import READERS, run_gate
 from backend.gate.review import ReviewError, ReviewSession
+from backend.api import qr_registry
+from backend.gate.name_check import name_warnings, unit_warnings
 
 ROOT = Path(__file__).resolve().parents[2]
 RUNTIME = Path(os.getenv("DAWAI_RUNTIME_DIR", ROOT / "data" / "runtime"))
-ALLOWED_LANGUAGES = set(filter(None, os.getenv("DAWAI_LANGUAGES", "hi,ta").split(",")))
+SUPPORTED_LANGUAGES = {"en", "hi"}     # patient plan + voice languages (Tamil dropped 2026-12-15)
+ALLOWED_LANGUAGES = set(filter(None, os.getenv("DAWAI_LANGUAGES", "en,hi").split(","))) & SUPPORTED_LANGUAGES \
+    or SUPPORTED_LANGUAGES
 MAX_UPLOAD = 10 * 1024 * 1024
 IMAGE_TYPES = {".png", ".jpg", ".jpeg", ".webp", ".heic", ".heif"}
 
-# One colour + one shape per medicine, so medicines differ in greyscale too (A8). Index into this list.
-MEDICINE_LOOKS = [
-    {"colour": "#D55E00", "shape": "circle"}, {"colour": "#0072B2", "shape": "square"},
-    {"colour": "#009E73", "shape": "triangle"}, {"colour": "#CC79A7", "shape": "diamond"},
-    {"colour": "#E69F00", "shape": "hexagon"}, {"colour": "#56B4E9", "shape": "star"},
-    {"colour": "#000000", "shape": "cross"}, {"colour": "#F0E442", "shape": "heart"},
-]
+# One colour + one shape per medicine, so medicines differ in greyscale too (A8). Source: backend/visual/looks.json.
+from backend.visual import full_visual, look_for, looks as _looks, plan_visual  # noqa: E402
+
+MEDICINE_LOOKS = [{"colour": l["colour"], "shape": l["shape"]} for l in _looks()]
 
 _sessions: dict[str, ReviewSession] = {}
 _lock = Lock()
@@ -83,9 +85,26 @@ def _state(rid: str, s: ReviewSession, extras: dict | None = None) -> dict:
         "plan_id": (s.approved or {}).get("plan_id"),
         "approved_plan": s.approved,          # pharmacist view of the approved plan (has names); patients use /api/plans
         "languages": sorted(ALLOWED_LANGUAGES),
+        "looks": MEDICINE_LOOKS,              # colour + shape by position, same as the approved plan
+        "name_warnings": _name_warnings(s),   # why a name may hold part of the directions (shown, never fixed)
     }
     if extras:
         out.update(extras)
+    return out
+
+
+def _name_warnings(s: ReviewSession) -> dict:
+    """{line_index: {"value": current name or None, "current": [...], "readers": {reader: [...]}}} for lines with a warning."""
+    out = {}
+    for l in s.gate.lines:
+        if l.line_index in s.removed:
+            continue
+        cur = s.current_value(l.line_index, "medicine_name")
+        votes = l.get("medicine_name").votes or {}
+        readers = {r: w for r, v in votes.items() if (w := name_warnings(v))}
+        unit = unit_warnings(cur, s.current_value(l.line_index, "form"), s.current_value(l.line_index, "dose_unit"))
+        if name_warnings(cur) or readers or unit:
+            out[l.line_index] = {"value": cur, "current": name_warnings(cur), "readers": readers, "unit": unit}
     return out
 
 
@@ -94,7 +113,7 @@ def patient_plan(approved: dict) -> dict:
     meds = []
     for n, m in enumerate(approved["medicines"]):
         meds.append({
-            "look": MEDICINE_LOOKS[n % len(MEDICINE_LOOKS)],
+            "look": approved.get("looks", [None] * (n + 1))[n] or look_for(n),   # colour, shape, token_svg
             "form": m["form"],                    # picks the pill / bottle icon
             "dose_unit": m["dose_unit"],
             "dosage": m["dosage"],                # numbers become dots on the page, never digits
@@ -105,7 +124,8 @@ def patient_plan(approved: dict) -> dict:
             "audio_key": f"{approved['plan_id']}_{n}",   # voice clip per medicine (ElevenLabs, later)
         })
     return {"plan_id": approved["plan_id"], "language": approved["language"],
-            "start": approved["approved_at"], "medicines": meds}
+            "start": approved["approved_at"], "medicines": meds,
+            "visual": approved.get("visual") or plan_visual(approved["medicines"])}   # the icons, stored in the plan
 
 
 def _replay(n: str):
@@ -176,6 +196,13 @@ def create_app() -> Flask:
     @app.get("/api/health")
     def health():
         return {"ok": True}
+
+    @app.get("/api/visual")
+    def visual():
+        """The shared icon set (same icons an approved plan stores), for screens before approval."""
+        resp = jsonify(full_visual())
+        resp.headers["Cache-Control"] = "public, max-age=3600"
+        return resp
 
     @app.get("/api/demo/<name>")
     def demo_image(name):
@@ -259,19 +286,56 @@ def create_app() -> Flask:
             if s.approved is not None:
                 abort(400, "already approved")
             approved = s.approve(b.get("pharmacist_id", ""), b.get("language", ""), ALLOWED_LANGUAGES)
-            approved["plan_id"] = _new_id(8)
+            approved["plan_id"] = qr_registry.new_token()   # unguessable; also the QR's id
             approved["review_id"] = rid
+            # The icons are fixed at approval and travel with the plan: every app draws exactly these.
+            approved["looks"] = [look_for(n) for n in range(len(approved["medicines"]))]
+            approved["visual"] = plan_visual(approved["medicines"])
+        try:
+            link = qr_registry.register(RUNTIME, approved["plan_id"], rid)          # the QR, stored in the database
+        except qr_registry.StoreError as e:
+            s.approved = None                                                       # nothing half-approved
+            print(f"[qr] could not store the QR id: {e}", file=sys.stderr, flush=True)
+            abort(503, f"Approval not saved: the QR database is unavailable. {e}")
+        approved["qr_url"] = link["url"]
         _save(RUNTIME / "approved" / f"{approved['plan_id']}.json", approved)       # pharmacist record (has names)
         _save(RUNTIME / "plans" / f"{approved['plan_id']}.json", patient_plan(approved))  # patient view (no text)
         _save(RUNTIME / "reviews" / f"{rid}.json", _state(rid, s))
-        return jsonify({"plan_id": approved["plan_id"], "review": _state(rid, s)})
+        # ElevenLabs audio in the patient's language, made now so the first tap plays at once.
+        from backend.api.voice_routes import approved_scripts
+        from backend.voice import tts
+        tts.pregenerate([(t, approved["language"]) for t in approved_scripts(approved, approved["language"])])
+        return jsonify({"plan_id": approved["plan_id"], "qr_url": approved["qr_url"], "review": _state(rid, s)})
 
     @app.get("/api/plans/<plan_id>")
     def plan(plan_id):
         path = RUNTIME / "plans" / f"{Path(plan_id).name}.json"
-        if not path.is_file():
+        try:
+            link = qr_registry.lookup(RUNTIME, plan_id)
+        except qr_registry.StoreError as e:
+            abort(503, str(e))
+        if link and link["revoked"]:
+            abort(410, "this QR code was withdrawn by the pharmacy")
+        if not path.is_file() or (not link and qr_registry.TOKEN.match(plan_id)):
             abort(404, "no approved plan with this id")
         return jsonify(json.loads(path.read_text(encoding="utf-8")))
+
+    @app.get("/api/qr/<token>")
+    def qr_link(token):
+        """Pharmacist view of one QR: where it points and when it was made (no patient data)."""
+        try:
+            link = qr_registry.lookup(RUNTIME, token)
+        except qr_registry.StoreError as e:
+            abort(503, str(e))
+        if not link:
+            abort(404, "unknown QR code")
+        return {k: link[k] for k in ("token", "url", "created_at", "revoked")}
+
+    @app.get("/api/network")
+    def network():
+        """Where a phone on the same Wi-Fi finds the patient app (used for the QR)."""
+        return {"lan_ip": qr_registry.lan_ip(), "patient_app": qr_registry.patient_app_base(),
+                "qr_store": qr_registry.store_name()}
 
     # ---- Adaption live model: the Colab GPU registers its (changing) tunnel address here.
     # Protected by ADAPTION_API_KEY, the same shared password the backend sends to the model server.
@@ -295,6 +359,12 @@ def create_app() -> Flask:
         else:
             os.environ.pop("ADAPTION_API_BASE", None)   # empty base = switch live Adaption off
         return {"live_configured": bool(base)}
+
+    # ---- Standalone patient app + caregiver app: taken taps and caregiver invites (companion.py).
+    from backend.api.companion import register_companion
+    register_companion(app)
+    from backend.api.voice_routes import register_voice
+    register_voice(app)
 
     # ---- The built website (frontend/dist), so one server gives one public address.
     dist = Path(os.getenv("DAWAI_FRONTEND_DIST", ROOT / "frontend" / "dist")).resolve()

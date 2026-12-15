@@ -1,0 +1,210 @@
+{
+  "image": "test_images\\4.png",
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "run_index": 2,
+  "failure_kind": null,
+  "failure_detail": null,
+  "attempts": [
+    "transient_api_error 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "ok"
+  ],
+  "output": {
+    "schema_version": "1.0",
+    "prescription_id": "rx_image_4",
+    "reader": "gemini",
+    "run_index": 2,
+    "medicines": [
+      {
+        "line_index": 1,
+        "medicine_name": "T. Acyclovir 400",
+        "form": "tablet",
+        "source_line": "T. Acyclovir 400 1-0-0-1 x 5 days",
+        "dosage": {
+          "morning": 1.0,
+          "afternoon": 0.0,
+          "evening": 0.0,
+          "night": 1.0
+        },
+        "dose_unit": "tablet",
+        "food_relation": null,
+        "duration_days": 5,
+        "as_needed": false,
+        "max_per_day": null,
+        "needs_pharmacist": true,
+        "reason_codes": [
+          "ambiguous_food_relation"
+        ],
+        "reason_text": "Food relation not stated on prescription",
+        "flagged_fields": [
+          "food_relation"
+        ],
+        "evidence": {
+          "medicine_name": {
+            "ymin": 444,
+            "xmin": 218,
+            "ymax": 469,
+            "xmax": 443
+          },
+          "dosage": {
+            "ymin": 444,
+            "xmin": 612,
+            "ymax": 490,
+            "xmax": 940
+          },
+          "food_relation": null,
+          "duration_days": {
+            "ymin": 476,
+            "xmin": 894,
+            "ymax": 501,
+            "xmax": 947
+          },
+          "as_needed": null
+        }
+      },
+      {
+        "line_index": 2,
+        "medicine_name": "T. Zincovit",
+        "form": "tablet",
+        "source_line": "T. Zincovit 1-0-0-0 x 1 week",
+        "dosage": {
+          "morning": 1.0,
+          "afternoon": 0.0,
+          "evening": 0.0,
+          "night": 0.0
+        },
+        "dose_unit": "tablet",
+        "food_relation": null,
+        "duration_days": 7,
+        "as_needed": false,
+        "max_per_day": null,
+        "needs_pharmacist": true,
+        "reason_codes": [
+          "ambiguous_food_relation"
+        ],
+        "reason_text": "Food relation not stated on prescription",
+        "flagged_fields": [
+          "food_relation"
+        ],
+        "evidence": {
+          "medicine_name": {
+            "ymin": 526,
+            "xmin": 222,
+            "ymax": 551,
+            "xmax": 357
+          },
+          "dosage": {
+            "ymin": 528,
+            "xmin": 613,
+            "ymax": 587,
+            "xmax": 971
+          },
+          "food_relation": null,
+          "duration_days": {
+            "ymin": 559,
+            "xmin": 898,
+            "ymax": 585,
+            "xmax": 970
+          },
+          "as_needed": null
+        }
+      },
+      {
+        "line_index": 3,
+        "medicine_name": "T. Limcee 500",
+        "form": "tablet",
+        "source_line": "T. Limcee 500 1-0-0-1 x 1 week",
+        "dosage": {
+          "morning": 1.0,
+          "afternoon": 0.0,
+          "evening": 0.0,
+          "night": 1.0
+        },
+        "dose_unit": "tablet",
+        "food_relation": null,
+        "duration_days": 7,
+        "as_needed": false,
+        "max_per_day": null,
+        "needs_pharmacist": true,
+        "reason_codes": [
+          "ambiguous_food_relation"
+        ],
+        "reason_text": "Food relation not stated on prescription",
+        "flagged_fields": [
+          "food_relation"
+        ],
+        "evidence": {
+          "medicine_name": {
+            "ymin": 605,
+            "xmin": 218,
+            "ymax": 634,
+            "xmax": 516
+          },
+          "dosage": {
+            "ymin": 606,
+            "xmin": 612,
+            "ymax": 666,
+            "xmax": 959
+          },
+          "food_relation": null,
+          "duration_days": {
+            "ymin": 638,
+            "xmin": 894,
+            "ymax": 665,
+            "xmax": 958
+          },
+          "as_needed": null
+        }
+      },
+      {
+        "line_index": 4,
+        "medicine_name": "Caladryl lotion",
+        "form": null,
+        "source_line": "Caladryl lotion 2/4",
+        "dosage": {
+          "morning": null,
+          "afternoon": null,
+          "evening": null,
+          "night": null
+        },
+        "dose_unit": null,
+        "food_relation": null,
+        "duration_days": null,
+        "as_needed": false,
+        "max_per_day": null,
+        "needs_pharmacist": true,
+        "reason_codes": [
+          "unclear_form",
+          "ambiguous_dose",
+          "ambiguous_food_relation",
+          "ambiguous_duration"
+        ],
+        "reason_text": "Topical form, unclear dose quantity and unstated duration and food relation",
+        "flagged_fields": [
+          "form",
+          "dosage",
+          "dose_unit",
+          "food_relation",
+          "duration_days"
+        ],
+        "evidence": {
+          "medicine_name": {
+            "ymin": 660,
+            "xmin": 236,
+            "ymax": 692,
+            "xmax": 393
+          },
+          "dosage": {
+            "ymin": 660,
+            "xmin": 591,
+            "ymax": 690,
+            "xmax": 639
+          },
+          "food_relation": null,
+          "duration_days": null,
+          "as_needed": null
+        }
+      }
+    ]
+  }
+}

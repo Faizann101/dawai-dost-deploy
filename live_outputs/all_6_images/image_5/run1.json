@@ -1,0 +1,195 @@
+{
+  "image": "test_images\\5.png",
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "run_index": 1,
+  "failure_kind": null,
+  "failure_detail": null,
+  "attempts": [
+    "ok"
+  ],
+  "output": {
+    "schema_version": "1.0",
+    "prescription_id": "rx_image_5",
+    "reader": "gemini",
+    "run_index": 1,
+    "medicines": [
+      {
+        "line_index": 1,
+        "medicine_name": "Opox-CV 200mg",
+        "form": "tablet",
+        "source_line": "T. Opox-CV 200mg 1-0-1",
+        "dosage": {
+          "morning": 1.0,
+          "afternoon": 0.0,
+          "evening": 0.0,
+          "night": 1.0
+        },
+        "dose_unit": "tablet",
+        "food_relation": null,
+        "duration_days": null,
+        "as_needed": false,
+        "max_per_day": null,
+        "needs_pharmacist": true,
+        "reason_codes": [
+          "ambiguous_food_relation",
+          "ambiguous_duration"
+        ],
+        "reason_text": "Food relation and duration not stated on prescription.",
+        "flagged_fields": [
+          "food_relation",
+          "duration_days"
+        ],
+        "evidence": {
+          "medicine_name": {
+            "ymin": 403,
+            "xmin": 251,
+            "ymax": 435,
+            "xmax": 560
+          },
+          "dosage": {
+            "ymin": 454,
+            "xmin": 568,
+            "ymax": 490,
+            "xmax": 677
+          },
+          "food_relation": null,
+          "duration_days": null,
+          "as_needed": null
+        }
+      },
+      {
+        "line_index": 2,
+        "medicine_name": "Altilose-SP",
+        "form": "tablet",
+        "source_line": "T. Altilose-SP 1-1-1",
+        "dosage": {
+          "morning": 1.0,
+          "afternoon": 1.0,
+          "evening": 0.0,
+          "night": 1.0
+        },
+        "dose_unit": "tablet",
+        "food_relation": null,
+        "duration_days": null,
+        "as_needed": false,
+        "max_per_day": null,
+        "needs_pharmacist": true,
+        "reason_codes": [
+          "ambiguous_food_relation",
+          "ambiguous_duration"
+        ],
+        "reason_text": "Food relation and duration not stated on prescription.",
+        "flagged_fields": [
+          "food_relation",
+          "duration_days"
+        ],
+        "evidence": {
+          "medicine_name": {
+            "ymin": 512,
+            "xmin": 236,
+            "ymax": 556,
+            "xmax": 491
+          },
+          "dosage": {
+            "ymin": 530,
+            "xmin": 526,
+            "ymax": 597,
+            "xmax": 756
+          },
+          "food_relation": null,
+          "duration_days": null,
+          "as_needed": null
+        }
+      },
+      {
+        "line_index": 3,
+        "medicine_name": "Breezy",
+        "form": "tablet",
+        "source_line": "T. Breezy 0-0-1",
+        "dosage": {
+          "morning": 0.0,
+          "afternoon": 0.0,
+          "evening": 0.0,
+          "night": 1.0
+        },
+        "dose_unit": "tablet",
+        "food_relation": null,
+        "duration_days": null,
+        "as_needed": false,
+        "max_per_day": null,
+        "needs_pharmacist": true,
+        "reason_codes": [
+          "ambiguous_food_relation",
+          "ambiguous_duration"
+        ],
+        "reason_text": "Food relation and duration not stated on prescription.",
+        "flagged_fields": [
+          "food_relation",
+          "duration_days"
+        ],
+        "evidence": {
+          "medicine_name": {
+            "ymin": 622,
+            "xmin": 240,
+            "ymax": 655,
+            "xmax": 355
+          },
+          "dosage": {
+            "ymin": 612,
+            "xmin": 431,
+            "ymax": 652,
+            "xmax": 594
+          },
+          "food_relation": null,
+          "duration_days": null,
+          "as_needed": null
+        }
+      },
+      {
+        "line_index": 4,
+        "medicine_name": "Slipen-D 40mg",
+        "form": "tablet",
+        "source_line": "T. Slipen-D 40mg 1-0-1 [SOS]",
+        "dosage": {
+          "morning": null,
+          "afternoon": null,
+          "evening": null,
+          "night": null
+        },
+        "dose_unit": "tablet",
+        "food_relation": null,
+        "duration_days": null,
+        "as_needed": true,
+        "max_per_day": null,
+        "needs_pharmacist": true,
+        "reason_codes": [
+          "ambiguous_food_relation",
+          "ambiguous_duration"
+        ],
+        "reason_text": "Food relation and duration not stated on prescription.",
+        "flagged_fields": [
+          "food_relation",
+          "duration_days"
+        ],
+        "evidence": {
+          "medicine_name": {
+            "ymin": 720,
+            "xmin": 236,
+            "ymax": 765,
+            "xmax": 526
+          },
+          "dosage": null,
+          "food_relation": null,
+          "duration_days": null,
+          "as_needed": {
+            "ymin": 757,
+            "xmin": 791,
+            "ymax": 792,
+            "xmax": 883
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+[
+ {
+  "colour": "#D55E00",
+  "shape": "circle"
+ },
+ {
+  "colour": "#0072B2",
+  "shape": "square"
+ },
+ {
+  "colour": "#009E73",
+  "shape": "triangle"
+ },
+ {
+  "colour": "#CC79A7",
+  "shape": "diamond"
+ },
+ {
+  "colour": "#E69F00",
+  "shape": "hexagon"
+ },
+ {
+  "colour": "#56B4E9",
+  "shape": "star"
+ },
+ {
+  "colour": "#000000",
+  "shape": "cross"
+ },
+ {
+  "colour": "#F0E442",
+  "shape": "heart"
+ }
+]
