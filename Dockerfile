@@ -6,9 +6,9 @@ WORKDIR /web
 COPY pharmacist/package.json pharmacist/package-lock.json ./pharmacist/
 COPY dawai-patient/package.json dawai-patient/package-lock.json ./dawai-patient/
 COPY caregiver-app/package.json caregiver-app/package-lock.json ./caregiver-app/
-RUN cd pharmacist && npm ci --no-audit --no-fund \
- && cd ../dawai-patient && npm ci --no-audit --no-fund \
- && cd ../caregiver-app && npm ci --no-audit --no-fund
+RUN cd pharmacist && npm install --no-audit --no-fund \
+ && cd ../dawai-patient && npm install --no-audit --no-fund \
+ && cd ../caregiver-app && npm install --no-audit --no-fund
 COPY pharmacist/ ./pharmacist/
 COPY dawai-patient/ ./dawai-patient/
 COPY caregiver-app/ ./caregiver-app/
